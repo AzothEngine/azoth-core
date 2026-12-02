@@ -1,0 +1,1608 @@
+{
+  "version": 2,
+  "files": {
+    ".github/actions/setup-build/action.yml": {
+      "sha256": "fca2f2d6b44448f629d273efdb11ca0e1f5e09950400a342a180d8c9352d1212",
+      "source": "azoth/packages/common/.github/actions/setup-build/action.yml"
+    },
+    ".github/pull_request_template.md": {
+      "sha256": "27c4e81d552332d3739d12ccef58e89b15d2678b57ebd8163be3e4974d6ff0b8",
+      "source": "azoth/packages/common/.github/pull_request_template.md"
+    },
+    ".github/scripts/cla.py": {
+      "sha256": "9ef37ffeb681523732a40866f0fc487d43d98cd00e8825456eabfe70cdbf99dd",
+      "source": ".github/scripts/cla.py"
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "abf2185d250826109ca488e536c6bddcefe51e104ec876271c652c5d84ebef2e",
+      "source": "azoth/packages/common/.github/workflows/ci.yml"
+    },
+    ".github/workflows/cla.yml": {
+      "sha256": "3d0d3205ef0fde047a7f0d2ddcb1f0d1cc8da7237cfd1be045ae3c1c010578ec",
+      "source": "azoth/packages/common/.github/workflows/cla.yml"
+    },
+    ".gitignore": {
+      "sha256": "25ca404b018e3bca3ed3f6d8d12134daaa3d292209ac818cfadc64bd210986ad",
+      "source": "azoth/packages/common/.gitignore"
+    },
+    "CLA-SIGNING.md": {
+      "sha256": "094610cc69fd6a6a915aa54c3fa1da9559644a9c24322fb7423375bcb17cf23d",
+      "source": "azoth/packages/docs/CLA-SIGNING.md"
+    },
+    "CLA.md": {
+      "sha256": "96dd3a00af6f1b2691d4c1ae7e6819ab922378060ccb8abb236696f2a97d4380",
+      "source": "azoth/packages/docs/CLA.md"
+    },
+    "CMakeLists.txt": {
+      "sha256": "267edd58a2df341b61e9c6ab2f4e92ab334cb8a622571f68be37c34ff139e450",
+      "source": "azoth/packages/libs/core/CMakeLists.txt"
+    },
+    "CONTRIBUTING-EXT.md": {
+      "sha256": "f2040ebd1b98baa2e8117495a08152453393840c9bc713de02deb8d424598075",
+      "source": "azoth/packages/libs/core/CONTRIBUTING-EXT.md"
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "c18a93870045e6fd6f6cdfe0913a8328792a50d7e59142624ffbcde0bf947118",
+      "source": "azoth/packages/docs/CONTRIBUTING.md"
+    },
+    "LICENSE": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Commercial.txt": {
+      "sha256": "9c72ba5db9c08c477520b8c211a23819eca1961b2020cf60036596f749287831",
+      "source": "LICENSES/LicenseRef-Azoth-Commercial.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Public-1.0.txt": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "LICENSES/LicenseRef-libassert-MIT.txt": {
+      "sha256": "9459b06e1057badf6a5c15cdd2aca08322c93d9d12a19c01906d9b3e1fa7ce40",
+      "source": "LICENSES/LicenseRef-libassert-MIT.txt"
+    },
+    "LICENSES/LicenseRef-variant-MIT.txt": {
+      "sha256": "4fc49d6b1fe4b3e20d6aab56e26f24a3c9961acc81094107e09b73f3479a81e9",
+      "source": "LICENSES/LicenseRef-variant-MIT.txt"
+    },
+    "LICENSES/LicenseRef-zstring-view-MIT.txt": {
+      "sha256": "49a3c4dfc53e6433f65b3936c2e88fa58609eac65c22e0025805bf3173fea039",
+      "source": "LICENSES/LicenseRef-zstring-view-MIT.txt"
+    },
+    "README.md": {
+      "sha256": "b71d0e163fcd5c8cf8e62676faff412285d7e9550d8bab713e5bda7120e43496",
+      "source": "azoth/packages/libs/core/README.md"
+    },
+    "cmake/AzothAppleLink.cmake": {
+      "sha256": "5e96831f5c60bcef96105901ba943b6f314c36f4cb5de9a8251cb20f1ecb72dd",
+      "source": "azoth/packages/cmake/AzothAppleLink.cmake"
+    },
+    "cmake/AzothApplyPatches.cmake": {
+      "sha256": "231398e8f38a1c868075c07dd2c0cd90ad6f88f9267931b588636f042b9930a3",
+      "source": "azoth/packages/cmake/AzothApplyPatches.cmake"
+    },
+    "cmake/AzothLibrary.cmake": {
+      "sha256": "994cf2793ee3fc4c9ffc48597eeefd86cc72256fdb6b573b89fb4f6109cf2873",
+      "source": "azoth/packages/cmake/AzothLibrary.cmake"
+    },
+    "cmake/AzothPublicSources.cmake": {
+      "sha256": "b9c2cece22d72f892984632a3521916ab7c83e697d4cdc09a27017413d8ed604",
+      "source": "azoth/packages/common/cmake/AzothPublicSources.cmake"
+    },
+    "cmake/Sources.cmake": {
+      "sha256": "b1e2c083cfe5645090e8b941b36671b3c67dae1321903bb47f12c2dcf8d2ae4e",
+      "source": "azoth/packages/libs/core/cmake/Sources.cmake"
+    },
+    "lib/include/azoth/core/ascii.hpp": {
+      "sha256": "fbdedb387bc99be116fd262b9b969d8c3299804423bc69e21430fe372fe30f6c",
+      "source": "azoth/lib/include/azoth/core/ascii.hpp"
+    },
+    "lib/include/azoth/core/atomic/cc/atomic.h": {
+      "sha256": "051f250fd8f4087dc9ceb45d42fa33dc427aaf40407d2ba868c20af7c25781a8",
+      "source": "azoth/lib/include/azoth/core/atomic/cc/atomic.h"
+    },
+    "lib/include/azoth/core/atomic/cc/bool.h": {
+      "sha256": "4cbc0e5b202f734b57bdba4997915ea389780ca5284cc42ebb195b26c06d651f",
+      "source": "azoth/lib/include/azoth/core/atomic/cc/bool.h"
+    },
+    "lib/include/azoth/core/atomic/cc/config.h": {
+      "sha256": "fc33539c71d40ee28ff9cd2fd326e9562bd09da069e0f1e330896b5ed774ae32",
+      "source": "azoth/lib/include/azoth/core/atomic/cc/config.h"
+    },
+    "lib/include/azoth/core/atomic/cc/fence.h": {
+      "sha256": "1664459b07c76ca83bc4fdba7e4001237bd0bf22a0ea9590b8fbcff8e639f723",
+      "source": "azoth/lib/include/azoth/core/atomic/cc/fence.h"
+    },
+    "lib/include/azoth/core/atomic/cc/flag.h": {
+      "sha256": "7e6b324e5255190de04a5f672ffe2561085d5d163a88ee2b3a7d1dba7f3e7495",
+      "source": "azoth/lib/include/azoth/core/atomic/cc/flag.h"
+    },
+    "lib/include/azoth/core/atomic/cc/generic.h": {
+      "sha256": "1c12b536f51a15db882053dda0f0d8aa2db536a3de1ab73e13068935de0bba20",
+      "source": "azoth/lib/include/azoth/core/atomic/cc/generic.h"
+    },
+    "lib/include/azoth/core/atomic/cc/integer.h": {
+      "sha256": "72628b544a488964d6bbafd6f0defcf10bb82eb9ada76586a5bbc71b02bb9f4d",
+      "source": "azoth/lib/include/azoth/core/atomic/cc/integer.h"
+    },
+    "lib/include/azoth/core/atomic/cc/order.h": {
+      "sha256": "20d5e7632628171ce99d4a182c5f45b36bcde6bf27f16fda4dc0cc410f9b920f",
+      "source": "azoth/lib/include/azoth/core/atomic/cc/order.h"
+    },
+    "lib/include/azoth/core/atomic/cc/pointer.h": {
+      "sha256": "789fc46bbc1ff2f0d3782cd5fdffccbd288742190a8743b1a6e7d4f056ded7ab",
+      "source": "azoth/lib/include/azoth/core/atomic/cc/pointer.h"
+    },
+    "lib/include/azoth/core/atomic/cc/types.h": {
+      "sha256": "95f73cb2baf38344acbde70fbec14db5c4e763fe74cc0981304cf6745ae1675d",
+      "source": "azoth/lib/include/azoth/core/atomic/cc/types.h"
+    },
+    "lib/include/azoth/core/atomic/min_max.hpp": {
+      "sha256": "be769e518b3879d064b42dfe1d9bd506becf1e35b97cb8afc9128781cc939eab",
+      "source": "azoth/lib/include/azoth/core/atomic/min_max.hpp"
+    },
+    "lib/include/azoth/core/atomic/padded.hpp": {
+      "sha256": "3e9b370420d1ce4bd1678163a60d5a9341927c18400bb1db751e1a41dec4bdd1",
+      "source": "azoth/lib/include/azoth/core/atomic/padded.hpp"
+    },
+    "lib/include/azoth/core/atomic/shared.hpp": {
+      "sha256": "2b4015ea3a044df6601c92c11bfd48cc3b8de9a40d9230134a791c0c3f000d75",
+      "source": "azoth/lib/include/azoth/core/atomic/shared.hpp"
+    },
+    "lib/include/azoth/core/atomic/spin_lock.hpp": {
+      "sha256": "c716d249893f1564d576ae28ec712bd2094486014ad1e7c245dc0662624b5e48",
+      "source": "azoth/lib/include/azoth/core/atomic/spin_lock.hpp"
+    },
+    "lib/include/azoth/core/atomic/wait.hpp": {
+      "sha256": "308bad57b70a20ab51bc5219cb65db7b2d4beaabd74ac6d7a02dd52ff1a6d312",
+      "source": "azoth/lib/include/azoth/core/atomic/wait.hpp"
+    },
+    "lib/include/azoth/core/debug/__assert/assert-macros.hpp": {
+      "sha256": "acaa92895a0d3900b76bba49deb6d7b5ddeff60ea7a181641870acfee1014c7e",
+      "source": "azoth/lib/include/azoth/core/debug/__assert/assert-macros.hpp"
+    },
+    "lib/include/azoth/core/debug/__assert/expression-decomposition.hpp": {
+      "sha256": "e900b998c65ca02df450a366e602eabb3b07d0425821e866527027b4531d20e0",
+      "source": "azoth/lib/include/azoth/core/debug/__assert/expression-decomposition.hpp"
+    },
+    "lib/include/azoth/core/debug/__assert/is_specialization_of.hpp": {
+      "sha256": "0ba5d334d1490d241ba749c716a037da4800f51db54cd9ff33f6e1e0feccb35b",
+      "source": "azoth/lib/include/azoth/core/debug/__assert/is_specialization_of.hpp"
+    },
+    "lib/include/azoth/core/debug/__assert/platform.hpp": {
+      "sha256": "db6f6ff851a32a3aacd2d4c850d32befc75c8011627758ab8bb5fbae1f4d681b",
+      "source": "azoth/lib/include/azoth/core/debug/__assert/platform.hpp"
+    },
+    "lib/include/azoth/core/debug/__assert/stringification.hpp": {
+      "sha256": "e8d308ead90af0bf6c7395df9a5a2a6ada49b30a83a9af94b0a5ab3fcfbc7b08",
+      "source": "azoth/lib/include/azoth/core/debug/__assert/stringification.hpp"
+    },
+    "lib/include/azoth/core/debug/__assert/utilities.hpp": {
+      "sha256": "39e3991c61db3ee61e13b1f8015aa429b7cdaf56c3a02496322a33209c9ca72e",
+      "source": "azoth/lib/include/azoth/core/debug/__assert/utilities.hpp"
+    },
+    "lib/include/azoth/core/debug/assert.hpp": {
+      "sha256": "999b6a998b360165e1f76ddbacc4c566042d49529fac360d0ebe0bd3fa6a7048",
+      "source": "azoth/lib/include/azoth/core/debug/assert.hpp"
+    },
+    "lib/include/azoth/core/debug/bounds.hpp": {
+      "sha256": "d11c96221e79054efa8345486774c4329666fb9cb953dc15bdb5e303d411d426",
+      "source": "azoth/lib/include/azoth/core/debug/bounds.hpp"
+    },
+    "lib/include/azoth/core/debug/crash_report.hpp": {
+      "sha256": "f7d6c335ce17fb865dfebdaf884cac0f26035653ce4af3ea985887f09bf9ea3a",
+      "source": "azoth/lib/include/azoth/core/debug/crash_report.hpp"
+    },
+    "lib/include/azoth/core/debug/reporter_args.hpp": {
+      "sha256": "3203e2923e00f0ed945de21776c7799d9f877aca7f3c0098a335b1f9d29fb0bd",
+      "source": "azoth/lib/include/azoth/core/debug/reporter_args.hpp"
+    },
+    "lib/include/azoth/core/debug/sanitizers.hpp": {
+      "sha256": "c6f1bfe463d7859ccefd193a9cf630467bae0fb94cd3399279588d2219459788",
+      "source": "azoth/lib/include/azoth/core/debug/sanitizers.hpp"
+    },
+    "lib/include/azoth/core/debug/signal_safe_io.hpp": {
+      "sha256": "e4cb4d980c6dd53fae56c3d2e13e20590d280a8a19d3262a1526af43ca3c227f",
+      "source": "azoth/lib/include/azoth/core/debug/signal_safe_io.hpp"
+    },
+    "lib/include/azoth/core/debug/valgrind.hpp": {
+      "sha256": "0ff20cb239c76e549569bc08789ab0330b12a90280aeae8eed04b9cdfca98d75",
+      "source": "azoth/lib/include/azoth/core/debug/valgrind.hpp"
+    },
+    "lib/include/azoth/core/delegates/delegate.hpp": {
+      "sha256": "93dbcf5f39213782e3dafc8ebfa2b5fe4f2ce08e5b0bc0ca16a27d8e36cba903",
+      "source": "azoth/lib/include/azoth/core/delegates/delegate.hpp"
+    },
+    "lib/include/azoth/core/delegates/event.hpp": {
+      "sha256": "683e62ccce8f71695b6e7d8c70e3c0d8bf82a7356345dee645b1d8abe57b20d4",
+      "source": "azoth/lib/include/azoth/core/delegates/event.hpp"
+    },
+    "lib/include/azoth/core/delegates/fixed_delegate.hpp": {
+      "sha256": "0c858cb65fa4d6cd4b39bf0c90ad70ebc70d4453fa195a7afe7d907f6bfd8d27",
+      "source": "azoth/lib/include/azoth/core/delegates/fixed_delegate.hpp"
+    },
+    "lib/include/azoth/core/delegates/function_ref.hpp": {
+      "sha256": "797cb4e5967aa33e0dd4248b4bb5d490397988401d97b98ec797512a3c1df043",
+      "source": "azoth/lib/include/azoth/core/delegates/function_ref.hpp"
+    },
+    "lib/include/azoth/core/delegates/unique_delegate.hpp": {
+      "sha256": "53da3071362e1a37d31bca75277675a69aaeea4817028d5e3906ab0c7cbaea59",
+      "source": "azoth/lib/include/azoth/core/delegates/unique_delegate.hpp"
+    },
+    "lib/include/azoth/core/diagnostics/__print/print_format.hpp": {
+      "sha256": "3baecab7230aff684b7559b798a96f61fd66046a1a598ea1f137fa2bf27647a4",
+      "source": "azoth/lib/include/azoth/core/diagnostics/__print/print_format.hpp"
+    },
+    "lib/include/azoth/core/diagnostics/__print/print_output.hpp": {
+      "sha256": "500f6cdb27ea216c14e79f8604a2b9e2637a15072d1a1fd24231a9b5837062c1",
+      "source": "azoth/lib/include/azoth/core/diagnostics/__print/print_output.hpp"
+    },
+    "lib/include/azoth/core/diagnostics/__print/print_value.hpp": {
+      "sha256": "081be32768cd7d191c20b99bb3f7b975eb7b8ef2b3e869ca4c01e4a5b07c1b5f",
+      "source": "azoth/lib/include/azoth/core/diagnostics/__print/print_value.hpp"
+    },
+    "lib/include/azoth/core/diagnostics/log.hpp": {
+      "sha256": "89e1cb598fc8434993c993c77d453c6a572020f91e846b541962d58dc8e67264",
+      "source": "azoth/lib/include/azoth/core/diagnostics/log.hpp"
+    },
+    "lib/include/azoth/core/diagnostics/log_sink.hpp": {
+      "sha256": "fde731b6e23fddf171165df35187ffe2231d3d37abf2620045ff1490130cee1e",
+      "source": "azoth/lib/include/azoth/core/diagnostics/log_sink.hpp"
+    },
+    "lib/include/azoth/core/diagnostics/log_sinks.hpp": {
+      "sha256": "8bb201f2e6e507787a1bdc642692be9d45f5d373cbec48a1ea01266cb4844abc",
+      "source": "azoth/lib/include/azoth/core/diagnostics/log_sinks.hpp"
+    },
+    "lib/include/azoth/core/diagnostics/print.hpp": {
+      "sha256": "5bb112ab1cef97913c82b0f163e0fcf4d71921cd8fbb28c4f7a10984680de70d",
+      "source": "azoth/lib/include/azoth/core/diagnostics/print.hpp"
+    },
+    "lib/include/azoth/core/export/api.hpp": {
+      "sha256": "eb20c96a777ab6a27cb5794d88969eba3099bc282b2622de08218ad3d15c7f17",
+      "source": "azoth/lib/include/azoth/core/export/api.hpp"
+    },
+    "lib/include/azoth/core/export/module_abi.h": {
+      "sha256": "93583997a26a898f9f9c1b677e4be93a7b17470a80f8c71f2f1b5affc222f765",
+      "source": "azoth/lib/include/azoth/core/export/module_abi.h"
+    },
+    "lib/include/azoth/core/math/__detail/mat4_inverse.hpp": {
+      "sha256": "25e35e9f67d169bce00f9d8684d2005885fc12aaefb9431496bcdb3be2ce6ceb",
+      "source": "azoth/lib/include/azoth/core/math/__detail/mat4_inverse.hpp"
+    },
+    "lib/include/azoth/core/math/__detail/matrix_math.hpp": {
+      "sha256": "95e9d917cdf519247ea7b472b34637207015527bb6e743adf6b7ad944dfd6abf",
+      "source": "azoth/lib/include/azoth/core/math/__detail/matrix_math.hpp"
+    },
+    "lib/include/azoth/core/math/__detail/scalar_math.hpp": {
+      "sha256": "82d790056b828c6566a8ee2d9cfa0f436edbd45f908ae88c81e59738f58e6faf",
+      "source": "azoth/lib/include/azoth/core/math/__detail/scalar_math.hpp"
+    },
+    "lib/include/azoth/core/math/__internal/impl/mat3_conversions.inl": {
+      "sha256": "07d999d0e73242f568f8a4cf1c8d3a6a29e2f99f6bb3dc17ced65b346194195f",
+      "source": "azoth/lib/include/azoth/core/math/__internal/impl/mat3_conversions.inl"
+    },
+    "lib/include/azoth/core/math/__internal/impl/mat4_conversions.inl": {
+      "sha256": "05bfcdac236b2cb160665869504d55bbb67f61d56c549560d25bbf404271d271",
+      "source": "azoth/lib/include/azoth/core/math/__internal/impl/mat4_conversions.inl"
+    },
+    "lib/include/azoth/core/math/__internal/impl/quat_conversions.inl": {
+      "sha256": "2286ab518e865f4af1d31439870776391b660585de7f1afed19adb55d0405044",
+      "source": "azoth/lib/include/azoth/core/math/__internal/impl/quat_conversions.inl"
+    },
+    "lib/include/azoth/core/math/__internal/impl/vec2_conversions.inl": {
+      "sha256": "5c8106f65c781500cada210402e631f4684d95559dc624f0ae0e9771d294f205",
+      "source": "azoth/lib/include/azoth/core/math/__internal/impl/vec2_conversions.inl"
+    },
+    "lib/include/azoth/core/math/__internal/impl/vec3_conversions.inl": {
+      "sha256": "05bcf75bb26662e35049f34e6e99719561a334ebae267280b65ddc0327eb94c4",
+      "source": "azoth/lib/include/azoth/core/math/__internal/impl/vec3_conversions.inl"
+    },
+    "lib/include/azoth/core/math/__internal/impl/vec3i_conversions.inl": {
+      "sha256": "204062bbc7a83d28773fd6ce23b82b2434a50daf543a1cb214d1647f7c14d17a",
+      "source": "azoth/lib/include/azoth/core/math/__internal/impl/vec3i_conversions.inl"
+    },
+    "lib/include/azoth/core/math/__internal/impl/vec4_conversions.inl": {
+      "sha256": "e40676d54819b614e4d44787516b6b140b187c221253acb0453206e7911a2cdf",
+      "source": "azoth/lib/include/azoth/core/math/__internal/impl/vec4_conversions.inl"
+    },
+    "lib/include/azoth/core/math/__internal/impl/vec4i_conversions.inl": {
+      "sha256": "7ff0bb3ae71fdca872eeebe5cc59f8018cc01ff8fc4e259c79cb8f04d73e6200",
+      "source": "azoth/lib/include/azoth/core/math/__internal/impl/vec4i_conversions.inl"
+    },
+    "lib/include/azoth/core/math/__internal/packing.hpp": {
+      "sha256": "3c46bb3089f3f40599adf10ba7241e01d4b747ee22cbf4f0b6847c4c902c7507",
+      "source": "azoth/lib/include/azoth/core/math/__internal/packing.hpp"
+    },
+    "lib/include/azoth/core/math/__internal/types/mat3.hpp": {
+      "sha256": "0163364cb84b7f867a9195ec800eeae5fc6cc67ddd9404eb09f745e0866ea6ca",
+      "source": "azoth/lib/include/azoth/core/math/__internal/types/mat3.hpp"
+    },
+    "lib/include/azoth/core/math/__internal/types/mat4.hpp": {
+      "sha256": "22c41e1583a9416e1276f6a558a0b3fdffd114f97c67f44e981394afd4d7ef7d",
+      "source": "azoth/lib/include/azoth/core/math/__internal/types/mat4.hpp"
+    },
+    "lib/include/azoth/core/math/aabb.hpp": {
+      "sha256": "a8d47a4da9cd3592ba9ef3fcf742ec6dcac5290e27ed2aea440b9688c5f25419",
+      "source": "azoth/lib/include/azoth/core/math/aabb.hpp"
+    },
+    "lib/include/azoth/core/math/batch/kernels.hpp": {
+      "sha256": "718061a2af2f99824fa20d9eac0d2f9a4077f14582eb19cdfbcd7cca275a9d78",
+      "source": "azoth/lib/include/azoth/core/math/batch/kernels.hpp"
+    },
+    "lib/include/azoth/core/math/batch/soa.hpp": {
+      "sha256": "6ecea0f47f72536875514411087b942d200b6c66777d3a226544ebc03cf699fb",
+      "source": "azoth/lib/include/azoth/core/math/batch/soa.hpp"
+    },
+    "lib/include/azoth/core/math/common.hpp": {
+      "sha256": "6d09884b5845fa1ea79b409beaac2dbd3b5a2ad1b2d3241f0498066d9d3d8025",
+      "source": "azoth/lib/include/azoth/core/math/common.hpp"
+    },
+    "lib/include/azoth/core/math/frustum.hpp": {
+      "sha256": "163f80c103f13f9c23d69482a41fc002f620ac8c792eebac793caf05631c8c47",
+      "source": "azoth/lib/include/azoth/core/math/frustum.hpp"
+    },
+    "lib/include/azoth/core/math/fwd.hpp": {
+      "sha256": "a4017ba89422fe7817b2f24b6ca2b77e2ed36eb0b6ec1ad3249aca44afeafdbf",
+      "source": "azoth/lib/include/azoth/core/math/fwd.hpp"
+    },
+    "lib/include/azoth/core/math/half.hpp": {
+      "sha256": "e24ad6e03d9e702f6b8b098836c01cf22ee4bcd36df438a7d24e18cab95ac188",
+      "source": "azoth/lib/include/azoth/core/math/half.hpp"
+    },
+    "lib/include/azoth/core/math/mat3.hpp": {
+      "sha256": "7570255d1bf84e35742b9582d62d5cb883c1976ac5a203c490cba7542413f95f",
+      "source": "azoth/lib/include/azoth/core/math/mat3.hpp"
+    },
+    "lib/include/azoth/core/math/mat4.hpp": {
+      "sha256": "2911ef69ff992605cfbf04061e55ba26d541f03b06739dfda0edb86a8cc346a7",
+      "source": "azoth/lib/include/azoth/core/math/mat4.hpp"
+    },
+    "lib/include/azoth/core/math/matrix_stack.hpp": {
+      "sha256": "f28e18160d5a8d050387b92865897d4e5818954dd92a6fc11820f2ba818ed03f",
+      "source": "azoth/lib/include/azoth/core/math/matrix_stack.hpp"
+    },
+    "lib/include/azoth/core/math/obb.hpp": {
+      "sha256": "97740e3edbcff5cd64bc16b3fd8df33eab76915875c5b108a1560b2e1c058948",
+      "source": "azoth/lib/include/azoth/core/math/obb.hpp"
+    },
+    "lib/include/azoth/core/math/plane.hpp": {
+      "sha256": "d7dbfb1bd88108d38cab4e386764d87254d639c216a8c07ff93dfb6d57199241",
+      "source": "azoth/lib/include/azoth/core/math/plane.hpp"
+    },
+    "lib/include/azoth/core/math/projection.hpp": {
+      "sha256": "090628e8a2d39c813aabec44f4790b992347d14ab32128c2a51328455c09d59c",
+      "source": "azoth/lib/include/azoth/core/math/projection.hpp"
+    },
+    "lib/include/azoth/core/math/quat.hpp": {
+      "sha256": "ee268d02ef15143acef5e66dbcd57b0e8e17250e0b5d53926fe80472868b2bfd",
+      "source": "azoth/lib/include/azoth/core/math/quat.hpp"
+    },
+    "lib/include/azoth/core/math/ray.hpp": {
+      "sha256": "8fbd9de8cead17071248a19ade4925e23ab0ec59913831dfa2343c07d5f30095",
+      "source": "azoth/lib/include/azoth/core/math/ray.hpp"
+    },
+    "lib/include/azoth/core/math/simd/mat4f_simd.hpp": {
+      "sha256": "8dc9b98c6cbb83c373cb3db68e257e0dcd43d326e02a22d3f206f39a0b78f4a0",
+      "source": "azoth/lib/include/azoth/core/math/simd/mat4f_simd.hpp"
+    },
+    "lib/include/azoth/core/math/simd/vec4d_simd.hpp": {
+      "sha256": "f5f4b0f51aac5acfb7592350222cbef4b6d4962c35f02f05437600c95c6c407f",
+      "source": "azoth/lib/include/azoth/core/math/simd/vec4d_simd.hpp"
+    },
+    "lib/include/azoth/core/math/simd/vec4f_simd.hpp": {
+      "sha256": "ee32851a2d15994d119eb5ea3736c03cf6149fc64e79de600e54c04e3c0bca4b",
+      "source": "azoth/lib/include/azoth/core/math/simd/vec4f_simd.hpp"
+    },
+    "lib/include/azoth/core/math/sphere.hpp": {
+      "sha256": "6b7cd591aa78495a672aae61665e35d0ab2f67c9f87912ff393e3e35fadf4f77",
+      "source": "azoth/lib/include/azoth/core/math/sphere.hpp"
+    },
+    "lib/include/azoth/core/math/transform.hpp": {
+      "sha256": "c8da8589611c8214755b64b5bb1649b2d8f84d83c2652c83207f6ec62ffedb1b",
+      "source": "azoth/lib/include/azoth/core/math/transform.hpp"
+    },
+    "lib/include/azoth/core/math/vec2.hpp": {
+      "sha256": "48c680ed9644729b5bca0b3d254a3b949e6228b63f5decfb572a405ec77d8484",
+      "source": "azoth/lib/include/azoth/core/math/vec2.hpp"
+    },
+    "lib/include/azoth/core/math/vec3.hpp": {
+      "sha256": "60827175ad8cc9817e807dfc7d36c3d095350eadb82546aa9489459a4d0df5ad",
+      "source": "azoth/lib/include/azoth/core/math/vec3.hpp"
+    },
+    "lib/include/azoth/core/math/vec3i.hpp": {
+      "sha256": "fdf58f9059ef3fe48eaf5f34348f4b5219c9373c170ffb3aeb4a573105a6ebbb",
+      "source": "azoth/lib/include/azoth/core/math/vec3i.hpp"
+    },
+    "lib/include/azoth/core/math/vec4.hpp": {
+      "sha256": "d87d3e9b8bc9dd4101e0f736486c736bc3bac6f752d02650c4766a6ffcfe50f2",
+      "source": "azoth/lib/include/azoth/core/math/vec4.hpp"
+    },
+    "lib/include/azoth/core/math/vec4i.hpp": {
+      "sha256": "3ee5961029c70a38909bab132f2c854ddb831ddf8009fb91ad41067da6599e75",
+      "source": "azoth/lib/include/azoth/core/math/vec4i.hpp"
+    },
+    "lib/include/azoth/core/memory/alloc.hpp": {
+      "sha256": "526d9647a800256e80a77503f42af66c3f89346dcbb7ea9bedf31f6cc1971341",
+      "source": "azoth/lib/include/azoth/core/memory/alloc.hpp"
+    },
+    "lib/include/azoth/core/memory/arena.hpp": {
+      "sha256": "33017aa53c76cd7c50eb7ffee0c58d2cb7498d01ad715004a24be2558200a362",
+      "source": "azoth/lib/include/azoth/core/memory/arena.hpp"
+    },
+    "lib/include/azoth/core/memory/arena_block.hpp": {
+      "sha256": "e3ab265aee91198587af2bfa57fd4cf923c98bb02535d39ac7c2c5d1227afc31",
+      "source": "azoth/lib/include/azoth/core/memory/arena_block.hpp"
+    },
+    "lib/include/azoth/core/memory/frame_allocator.hpp": {
+      "sha256": "79ca3173551e156c438679829f1e5c07b470ad8c623c2a33c218153803ddb0cf",
+      "source": "azoth/lib/include/azoth/core/memory/frame_allocator.hpp"
+    },
+    "lib/include/azoth/core/memory/is_sufficiently_aligned.hpp": {
+      "sha256": "8c12ba37c08365d48e2b9ad67a11e470a785d7d222b6b3cad9aa048de8b9a001",
+      "source": "azoth/lib/include/azoth/core/memory/is_sufficiently_aligned.hpp"
+    },
+    "lib/include/azoth/core/memory/linear_arena.hpp": {
+      "sha256": "a3c3ef87956b9a900c508f5dc841bb6d21ae42cc583eaa80fb5254e22aef4bb7",
+      "source": "azoth/lib/include/azoth/core/memory/linear_arena.hpp"
+    },
+    "lib/include/azoth/core/memory/memory_pool.hpp": {
+      "sha256": "c0c94d1f9901f1ba83d22f25293b6647f1a2c3d84f0594fd744e1d370f865d61",
+      "source": "azoth/lib/include/azoth/core/memory/memory_pool.hpp"
+    },
+    "lib/include/azoth/core/memory/mmap.hpp": {
+      "sha256": "7cfb68249603d9ba0f7273aec04768eeb91743ab1590081a62548bee8693d411",
+      "source": "azoth/lib/include/azoth/core/memory/mmap.hpp"
+    },
+    "lib/include/azoth/core/memory/owner.hpp": {
+      "sha256": "30eed48b0485f05035189ae76480359a5295d302f07249ba8ef3d7fa3960d2bc",
+      "source": "azoth/lib/include/azoth/core/memory/owner.hpp"
+    },
+    "lib/include/azoth/core/memory/resource_allocator.hpp": {
+      "sha256": "ef3ca81af2e583677b184f973bff534432bfd28650faeac1cad6c580da412226",
+      "source": "azoth/lib/include/azoth/core/memory/resource_allocator.hpp"
+    },
+    "lib/include/azoth/core/memory/tagged_heap.hpp": {
+      "sha256": "6a3e2ad823259d7facb023fb0b09d23e75ac3d3bdc14220d988b2913b51eaf4d",
+      "source": "azoth/lib/include/azoth/core/memory/tagged_heap.hpp"
+    },
+    "lib/include/azoth/core/platform/__detail/tsc_config.inl": {
+      "sha256": "ea4785b437129eb8c0bd3a34b264b809b2f1da55eacb73c5606c59fa39fe1c8f",
+      "source": "azoth/lib/include/azoth/core/platform/__detail/tsc_config.inl"
+    },
+    "lib/include/azoth/core/platform/__detail/tsc_scale.hpp": {
+      "sha256": "3a6b10d9444c5b39bcd30dd35bbcd4823ae3d09d1390060f86479542d0b580d4",
+      "source": "azoth/lib/include/azoth/core/platform/__detail/tsc_scale.hpp"
+    },
+    "lib/include/azoth/core/platform/arguments.hpp": {
+      "sha256": "a2565c243f12e25ab1f621bd67143b6a550e1ac6d160fba0e25f670859f0c228",
+      "source": "azoth/lib/include/azoth/core/platform/arguments.hpp"
+    },
+    "lib/include/azoth/core/platform/atomic_write.hpp": {
+      "sha256": "c507db98ba273d407325788404703681b1f84edefc8c6c4ffbf05528e6ba1700",
+      "source": "azoth/lib/include/azoth/core/platform/atomic_write.hpp"
+    },
+    "lib/include/azoth/core/platform/command_line.hpp": {
+      "sha256": "ef06c7329ef2a3100ca78823f0466a99fe53e3630e2d0ca0bcce26b5c59aa399",
+      "source": "azoth/lib/include/azoth/core/platform/command_line.hpp"
+    },
+    "lib/include/azoth/core/platform/cpu_features.hpp": {
+      "sha256": "3b809c88d178111b9521a2d52c1a56cf14f4e3508e8617208c581aae443cff5b",
+      "source": "azoth/lib/include/azoth/core/platform/cpu_features.hpp"
+    },
+    "lib/include/azoth/core/platform/darwin/amx.hpp": {
+      "sha256": "568831713ad9e1607eb04372fac5e67eff6edb084ac31dda30feb172bfbf1fc5",
+      "source": "azoth/lib/include/azoth/core/platform/darwin/amx.hpp"
+    },
+    "lib/include/azoth/core/platform/env.hpp": {
+      "sha256": "796d549fde5ed685297cbfd962e839fa89b5b4ac3e20a44fff987b373438f047",
+      "source": "azoth/lib/include/azoth/core/platform/env.hpp"
+    },
+    "lib/include/azoth/core/platform/env_entries.hpp": {
+      "sha256": "932b8ec4397b37ead2ffdcebe9b34430cfef7ca5254940370466986313e499a5",
+      "source": "azoth/lib/include/azoth/core/platform/env_entries.hpp"
+    },
+    "lib/include/azoth/core/platform/executable_path.hpp": {
+      "sha256": "89b2672bcc6920b3eaadbd64481ccbbcbaa2af17e1be92730f32573a82397b6f",
+      "source": "azoth/lib/include/azoth/core/platform/executable_path.hpp"
+    },
+    "lib/include/azoth/core/platform/read_file.hpp": {
+      "sha256": "3a71ff1ee4b783a69d1cd009442d00f19fc727989388f9ab4bd07aaf334e9cbc",
+      "source": "azoth/lib/include/azoth/core/platform/read_file.hpp"
+    },
+    "lib/include/azoth/core/platform/rename_file.hpp": {
+      "sha256": "d1906c6d836c4fa55b405878986ad02b553781787be7bc4e843d4bbaa55dad1f",
+      "source": "azoth/lib/include/azoth/core/platform/rename_file.hpp"
+    },
+    "lib/include/azoth/core/platform/resource_path.hpp": {
+      "sha256": "f0911a6d235537651aa45a7be7789582026eba04ac845c8296ee25d933bf7a93",
+      "source": "azoth/lib/include/azoth/core/platform/resource_path.hpp"
+    },
+    "lib/include/azoth/core/platform/secure_random.hpp": {
+      "sha256": "4c5d5ede4245425f687a7db2922953051e1c03b07fa05c332cdad68be4cd500a",
+      "source": "azoth/lib/include/azoth/core/platform/secure_random.hpp"
+    },
+    "lib/include/azoth/core/platform/sync_to_storage.hpp": {
+      "sha256": "d145479380e28d3b782dfbcdc2c81609873fb399f9b18d9a613bffff6776d9e4",
+      "source": "azoth/lib/include/azoth/core/platform/sync_to_storage.hpp"
+    },
+    "lib/include/azoth/core/platform/tsc_clock.hpp": {
+      "sha256": "9d370eef21d26acef969ce45d75098f296f067605be1a0ea19bfa7938c8b25b1",
+      "source": "azoth/lib/include/azoth/core/platform/tsc_clock.hpp"
+    },
+    "lib/include/azoth/core/platform/user_state_dir.hpp": {
+      "sha256": "079f8a89b399bf7162f22094a81ffabfd961a6921007e3b90c1bd4fff5119e53",
+      "source": "azoth/lib/include/azoth/core/platform/user_state_dir.hpp"
+    },
+    "lib/include/azoth/core/platform/utf8_path.hpp": {
+      "sha256": "dbf1445d83a2b2ccc776b97162a7561a1b477f16e81f2661b559a222d3572ee3",
+      "source": "azoth/lib/include/azoth/core/platform/utf8_path.hpp"
+    },
+    "lib/include/azoth/core/platform/win32/windows.hpp": {
+      "sha256": "d53e82bdf588ff8f30fa6652b6a5060c8d52fd566f6577514d12c0f038625033",
+      "source": "azoth/lib/include/azoth/core/platform/win32/windows.hpp"
+    },
+    "lib/include/azoth/core/profiling.hpp": {
+      "sha256": "14ddd018b8108d1660b1d2fc33fb3282d16e95eec5e35703cbdb0b6df2da9832",
+      "source": "azoth/lib/include/azoth/core/profiling.hpp"
+    },
+    "lib/include/azoth/core/stl/__detail/always_false.hpp": {
+      "sha256": "61fedda6218e6eb1a9c4bd9b1a053d971a4f4b7027f50e7d6df44683c20d9517",
+      "source": "azoth/lib/include/azoth/core/stl/__detail/always_false.hpp"
+    },
+    "lib/include/azoth/core/stl/__detail/ebo.hpp": {
+      "sha256": "084f577fb46fd78e30e9f99c2cbe265b2fb22565775a3c098b4434dc715c1a95",
+      "source": "azoth/lib/include/azoth/core/stl/__detail/ebo.hpp"
+    },
+    "lib/include/azoth/core/stl/__detail/flat_hash_table.hpp": {
+      "sha256": "73e2f5a8cfaa2bea7a3513f4fbd835319bc7705e16ac819be6025cb65a4f5dfb",
+      "source": "azoth/lib/include/azoth/core/stl/__detail/flat_hash_table.hpp"
+    },
+    "lib/include/azoth/core/stl/__detail/string_find.hpp": {
+      "sha256": "87e67639025d50add6114caa8a751e12cadc8efe315497673c0112889ff9e6d5",
+      "source": "azoth/lib/include/azoth/core/stl/__detail/string_find.hpp"
+    },
+    "lib/include/azoth/core/stl/__detail/vector_base.hpp": {
+      "sha256": "fa31f84e25545f06c056617d09f4dfff55b746b2d6fc10656083ef46c2d51105",
+      "source": "azoth/lib/include/azoth/core/stl/__detail/vector_base.hpp"
+    },
+    "lib/include/azoth/core/stl/aligned_storage.hpp": {
+      "sha256": "2b4837d70cf1a9caa987b8ab37a1d5b6fd0b15acfed400ecc9121923821d5b61",
+      "source": "azoth/lib/include/azoth/core/stl/aligned_storage.hpp"
+    },
+    "lib/include/azoth/core/stl/allocator.hpp": {
+      "sha256": "21adf5aae18bed3d354aa95889c93afc3484086b5ec6b2edc77d578fc222dac6",
+      "source": "azoth/lib/include/azoth/core/stl/allocator.hpp"
+    },
+    "lib/include/azoth/core/stl/array.hpp": {
+      "sha256": "58a69f708f4543412bb4fced7c33497058f894fce1c340e33cff8d9b1a4df0e8",
+      "source": "azoth/lib/include/azoth/core/stl/array.hpp"
+    },
+    "lib/include/azoth/core/stl/bit_vector.hpp": {
+      "sha256": "953672b17bb870184457bdc160f2e4f8a851c81a69be42b376b4827b7e2ef4ac",
+      "source": "azoth/lib/include/azoth/core/stl/bit_vector.hpp"
+    },
+    "lib/include/azoth/core/stl/bits.hpp": {
+      "sha256": "1776b46d3cae8a59625c9ab3d1e7a3492d637ae9630205db5e6493b2af7c3f90",
+      "source": "azoth/lib/include/azoth/core/stl/bits.hpp"
+    },
+    "lib/include/azoth/core/stl/bytes.hpp": {
+      "sha256": "a43482b4ba02888c888bfffae327b7f5b16320592746907fc8863eaf805e5397",
+      "source": "azoth/lib/include/azoth/core/stl/bytes.hpp"
+    },
+    "lib/include/azoth/core/stl/c_string.hpp": {
+      "sha256": "fbb7458bb0f860b69a1808f0494a62a7f824fb0e97ddebbf2fa174b9e07dd440",
+      "source": "azoth/lib/include/azoth/core/stl/c_string.hpp"
+    },
+    "lib/include/azoth/core/stl/compressed_pair.hpp": {
+      "sha256": "7f10ac29df625e55f23b7f1012d394c1894afd5f33dda51d3902604a27e9e1f4",
+      "source": "azoth/lib/include/azoth/core/stl/compressed_pair.hpp"
+    },
+    "lib/include/azoth/core/stl/compressed_tuple.hpp": {
+      "sha256": "1b8dc4403ffeccd3f5d02ec1cd06035334e5b1e641dcf5f3f939236267306048",
+      "source": "azoth/lib/include/azoth/core/stl/compressed_tuple.hpp"
+    },
+    "lib/include/azoth/core/stl/const_iterator.hpp": {
+      "sha256": "7a82bdfb4c785beab5a4b70d7530107b36434e2efc96eaf9395f1f487d0e4f68",
+      "source": "azoth/lib/include/azoth/core/stl/const_iterator.hpp"
+    },
+    "lib/include/azoth/core/stl/cstring_view.hpp": {
+      "sha256": "7cfcf5583edb0fd9be5a6ba1bdd6214684d08a149c605380b2393247cc8ffb26",
+      "source": "azoth/lib/include/azoth/core/stl/cstring_view.hpp"
+    },
+    "lib/include/azoth/core/stl/enum_flags.hpp": {
+      "sha256": "151c470ce2b09d2731512cf63d152c5252cd70ae10a7c2a8ec02d0c84a4f43d8",
+      "source": "azoth/lib/include/azoth/core/stl/enum_flags.hpp"
+    },
+    "lib/include/azoth/core/stl/fixed_string.hpp": {
+      "sha256": "af15764222ba982c5ebfe6d83fa02756d0a8e0a3861dd44a8dd67313e43544eb",
+      "source": "azoth/lib/include/azoth/core/stl/fixed_string.hpp"
+    },
+    "lib/include/azoth/core/stl/flat_hash_map.hpp": {
+      "sha256": "ecd7bfff23d3142da1c7ec7848654eaaa653ae57c824b431d7b567be6ca2d5cc",
+      "source": "azoth/lib/include/azoth/core/stl/flat_hash_map.hpp"
+    },
+    "lib/include/azoth/core/stl/flat_hash_set.hpp": {
+      "sha256": "cccc78cb8655aca77eb3f59a7dac90ccb7774aa904550765dff447ac11982587",
+      "source": "azoth/lib/include/azoth/core/stl/flat_hash_set.hpp"
+    },
+    "lib/include/azoth/core/stl/handle.hpp": {
+      "sha256": "db1045484a6f6d8a5295b8c347ea3a8201873d4bf05bf407f97976e33f6920ce",
+      "source": "azoth/lib/include/azoth/core/stl/handle.hpp"
+    },
+    "lib/include/azoth/core/stl/hash.hpp": {
+      "sha256": "9802bc35d89a301ce036cf89373ed601e7b7f381954d8a2a7ed78ddc5b736caa",
+      "source": "azoth/lib/include/azoth/core/stl/hash.hpp"
+    },
+    "lib/include/azoth/core/stl/hazard_pointer.hpp": {
+      "sha256": "25e9edad7cece07bbdba30b0ed72fdb096bd6317618bf0d4e9ff9dc6d5165a3d",
+      "source": "azoth/lib/include/azoth/core/stl/hazard_pointer.hpp"
+    },
+    "lib/include/azoth/core/stl/inplace_vector.hpp": {
+      "sha256": "64650c33e9502f7cafd8e7a1278fa2692d8ea2462c82dc544b86ee1c6b64cefd",
+      "source": "azoth/lib/include/azoth/core/stl/inplace_vector.hpp"
+    },
+    "lib/include/azoth/core/stl/little_endian.hpp": {
+      "sha256": "efc7eba4ea62d27de560186903f9e0e20667f477d341280cddf3be3f6b474187",
+      "source": "azoth/lib/include/azoth/core/stl/little_endian.hpp"
+    },
+    "lib/include/azoth/core/stl/manual_lifetime.hpp": {
+      "sha256": "fa66133374be511212859eaef880c309ff22b20382619b9483a04ca6d68bda27",
+      "source": "azoth/lib/include/azoth/core/stl/manual_lifetime.hpp"
+    },
+    "lib/include/azoth/core/stl/memory_resource.hpp": {
+      "sha256": "335ad9dd67dd4d41d009110dbfa8b01bfeef6e4f23955a5179c8b01e04a3a75c",
+      "source": "azoth/lib/include/azoth/core/stl/memory_resource.hpp"
+    },
+    "lib/include/azoth/core/stl/retain_ptr.hpp": {
+      "sha256": "c61d753ffa52b0a4039ff9fa865c73187a9e9c09cd74649ecc34eaa396d4088b",
+      "source": "azoth/lib/include/azoth/core/stl/retain_ptr.hpp"
+    },
+    "lib/include/azoth/core/stl/scope_exit.hpp": {
+      "sha256": "9fda67ba235e76243c8e4f972a1dfcb6f121e7e7d9b90317e4d04a3c8b089f8c",
+      "source": "azoth/lib/include/azoth/core/stl/scope_exit.hpp"
+    },
+    "lib/include/azoth/core/stl/slot_map.hpp": {
+      "sha256": "bcde180d4f4367d502cd16177c75827fd037687852d787bf0388c63970a199cd",
+      "source": "azoth/lib/include/azoth/core/stl/slot_map.hpp"
+    },
+    "lib/include/azoth/core/stl/small_vector.hpp": {
+      "sha256": "7e723704ccf36cd722b2cf93c928e9abaadb2d744e39fe054e4edc817e8259f1",
+      "source": "azoth/lib/include/azoth/core/stl/small_vector.hpp"
+    },
+    "lib/include/azoth/core/stl/sparse_set.hpp": {
+      "sha256": "2b823ca508c9e0dd4a6241482302badc150a22eba5da521e52c3bce45dfba92f",
+      "source": "azoth/lib/include/azoth/core/stl/sparse_set.hpp"
+    },
+    "lib/include/azoth/core/stl/spsc_ring.hpp": {
+      "sha256": "9e9806c9a83fe2cff930bfa4401845ec39b8afaf7cdbe19c7d0b56964440556e",
+      "source": "azoth/lib/include/azoth/core/stl/spsc_ring.hpp"
+    },
+    "lib/include/azoth/core/stl/static_string.hpp": {
+      "sha256": "cab3143194730b5b46d92123c516029aa0caaca506bfcb2243194d4f38e1938b",
+      "source": "azoth/lib/include/azoth/core/stl/static_string.hpp"
+    },
+    "lib/include/azoth/core/stl/string.hpp": {
+      "sha256": "fab32f43c4be069038c1b161afb8f56901fa2b77cc35620eaa38096b7b848633",
+      "source": "azoth/lib/include/azoth/core/stl/string.hpp"
+    },
+    "lib/include/azoth/core/stl/string_interner.hpp": {
+      "sha256": "48697b666a7905b2825b79005e9d1ab43df6a894fdcc920650fa8fc0fc8e8b97",
+      "source": "azoth/lib/include/azoth/core/stl/string_interner.hpp"
+    },
+    "lib/include/azoth/core/stl/unchecked_access.hpp": {
+      "sha256": "c0de05b3c3cd36897c65ce4c141c2af038717120344d6e848435c61935215c72",
+      "source": "azoth/lib/include/azoth/core/stl/unchecked_access.hpp"
+    },
+    "lib/include/azoth/core/stl/variant.hpp": {
+      "sha256": "86bc03b4aa63963b7ec8748774c9422ff33c2b29e1c16275a8c4a1ef7a0833ed",
+      "source": "azoth/lib/include/azoth/core/stl/variant.hpp"
+    },
+    "lib/include/azoth/core/stl/vector.hpp": {
+      "sha256": "67e0728319d46e4ff3af9debd8dad6d49e866a4c0ad6568c84df9c0960185c08",
+      "source": "azoth/lib/include/azoth/core/stl/vector.hpp"
+    },
+    "lib/include/azoth/core/subsystem/subsystem.hpp": {
+      "sha256": "7b9b5a69a464e0037f4ba80bc9f4150ca16e5c72be9e0cf429e8c0692d034a11",
+      "source": "azoth/lib/include/azoth/core/subsystem/subsystem.hpp"
+    },
+    "lib/include/azoth/core/subsystem/subsystem_host.hpp": {
+      "sha256": "d666534fcd0c1be046eb39fb14f962643ad4cdf0f67330db08f017bfefb74686",
+      "source": "azoth/lib/include/azoth/core/subsystem/subsystem_host.hpp"
+    },
+    "lib/include/azoth/core/traits/is_specialization_of.hpp": {
+      "sha256": "774a8e14ba8477b295bb7b11ede9c8d497f85583f7ed4d150431347362312c24",
+      "source": "azoth/lib/include/azoth/core/traits/is_specialization_of.hpp"
+    },
+    "lib/pins/benchmark.cmake": {
+      "sha256": "c39686071ca98966865af51f2da972c46b4629ffcb7645731fc5fd93f263607b",
+      "source": "azoth/lib/pins/benchmark.cmake"
+    },
+    "lib/pins/googletest.cmake": {
+      "sha256": "03ed412348b8d000846a910ec99d23e651bffe0a91d50a684144b60455ac621a",
+      "source": "azoth/lib/pins/googletest.cmake"
+    },
+    "lib/pins/pinned_version.cmake": {
+      "sha256": "215890080cecd6421dbfbf4e868286ead9dab3f0712c366ff295df617fa046ea",
+      "source": "azoth/lib/pins/pinned_version.cmake"
+    },
+    "lib/src/core/ascii.cpp": {
+      "sha256": "78a96ad9defc50fc8c165df372190ad58ed71576fa485b10bf506d671a6b747e",
+      "source": "azoth/lib/src/core/ascii.cpp"
+    },
+    "lib/src/core/atomic/cc/bool.cpp": {
+      "sha256": "b6399925ca787beae78b66aa4f9fb1b45774de5378274abf4f4708e9d5853fcd",
+      "source": "azoth/lib/src/core/atomic/cc/bool.cpp"
+    },
+    "lib/src/core/atomic/cc/fence.cpp": {
+      "sha256": "ff1455e2ffb1a4d07b6591aa554d5cc5a30eeef6e1bf8658586c979fb4c7724d",
+      "source": "azoth/lib/src/core/atomic/cc/fence.cpp"
+    },
+    "lib/src/core/atomic/cc/flag.cpp": {
+      "sha256": "50354ca7d986d6608919d0b502c96429b9ed111b2b4e25e9172e0e238c4c2045",
+      "source": "azoth/lib/src/core/atomic/cc/flag.cpp"
+    },
+    "lib/src/core/atomic/cc/integer.cpp": {
+      "sha256": "1d2a3d7aa6c98cde3a8cc522df84853cc87c4fa147b4b6c0911f04465a847e0b",
+      "source": "azoth/lib/src/core/atomic/cc/integer.cpp"
+    },
+    "lib/src/core/atomic/cc/pointer.cpp": {
+      "sha256": "5e5157d47af99c4e2e8180aea6e54d8847c3621f956c964b2a69f6d4a64cf637",
+      "source": "azoth/lib/src/core/atomic/cc/pointer.cpp"
+    },
+    "lib/src/core/atomic/cc/storage.hpp": {
+      "sha256": "886ac632f04889c15ecb1944450991647d3c978a85645a9249bc938362f8adb2",
+      "source": "azoth/lib/src/core/atomic/cc/storage.hpp"
+    },
+    "lib/src/core/atomic/wait.cpp": {
+      "sha256": "edd681dd08467168df7e8ea91149335c25ba35076a44bc5472f31dfa26d87cb6",
+      "source": "azoth/lib/src/core/atomic/wait.cpp"
+    },
+    "lib/src/core/debug/__assert/analysis.cpp": {
+      "sha256": "3ac9ee8364ba480a33e4ca76b15b06786615516e8496ad32308503491b9ac4c2",
+      "source": "azoth/lib/src/core/debug/__assert/analysis.cpp"
+    },
+    "lib/src/core/debug/__assert/analysis.hpp": {
+      "sha256": "6931a4818922b471347442e41a739a5909ed6be9dbb38e0922932278df1d40c4",
+      "source": "azoth/lib/src/core/debug/__assert/analysis.hpp"
+    },
+    "lib/src/core/debug/__assert/assert.cpp": {
+      "sha256": "3dd8cbfb999d4023cbd9a5e541fe8ce24e11a64050971227654c58e262ea4667",
+      "source": "azoth/lib/src/core/debug/__assert/assert.cpp"
+    },
+    "lib/src/core/debug/__assert/common.hpp": {
+      "sha256": "d8eccada1fe532e5c7b6b16137461918205b9806039cc00622f27f692f35f22b",
+      "source": "azoth/lib/src/core/debug/__assert/common.hpp"
+    },
+    "lib/src/core/debug/__assert/microfmt.hpp": {
+      "sha256": "5ae30d87d91c87501793e1946124ff4d41ed12928a14197882fe98985561ee7e",
+      "source": "azoth/lib/src/core/debug/__assert/microfmt.hpp"
+    },
+    "lib/src/core/debug/__assert/paths.cpp": {
+      "sha256": "e3bb8963f120381db7f982c7f98f46fba77e2e3a5edaa019aa7ac95a7ffbe7d6",
+      "source": "azoth/lib/src/core/debug/__assert/paths.cpp"
+    },
+    "lib/src/core/debug/__assert/paths.hpp": {
+      "sha256": "5a8b3805f275ed40dc4c84e86226fd87ef6a2227f42dd215c188d63ef3599f6d",
+      "source": "azoth/lib/src/core/debug/__assert/paths.hpp"
+    },
+    "lib/src/core/debug/__assert/platform.cpp": {
+      "sha256": "84200804604304ce90651f185e539e086830ce8a75674c6212a3bc27b9ebbce4",
+      "source": "azoth/lib/src/core/debug/__assert/platform.cpp"
+    },
+    "lib/src/core/debug/__assert/platform.hpp": {
+      "sha256": "9439dacf9adbc63204d90a6301ce9e7fe6accb2e57d2c2f4944f8e3f878f3ad9",
+      "source": "azoth/lib/src/core/debug/__assert/platform.hpp"
+    },
+    "lib/src/core/debug/__assert/printing.cpp": {
+      "sha256": "8399700be9acbdd587f4ac0fbc752172e85027e2e58e7672bef25fb39a512f4c",
+      "source": "azoth/lib/src/core/debug/__assert/printing.cpp"
+    },
+    "lib/src/core/debug/__assert/printing.hpp": {
+      "sha256": "e0cff4675ff400eba3b5981f3da5a245997b7885520b6e26b897e243cf134fde",
+      "source": "azoth/lib/src/core/debug/__assert/printing.hpp"
+    },
+    "lib/src/core/debug/__assert/stringification.cpp": {
+      "sha256": "9a579275d5055fad6d8fe844911bd9607046c42d511570deae30af77bb559333",
+      "source": "azoth/lib/src/core/debug/__assert/stringification.cpp"
+    },
+    "lib/src/core/debug/__assert/tokenizer.cpp": {
+      "sha256": "488d37841df54cd33c8c418bf48a0da48b500f22af5a75035eb1eb354596d672",
+      "source": "azoth/lib/src/core/debug/__assert/tokenizer.cpp"
+    },
+    "lib/src/core/debug/__assert/tokenizer.hpp": {
+      "sha256": "b5b936375e9a2acaba87cb18e3597033f5ffdd7e696435eee3101ea3db30e1f1",
+      "source": "azoth/lib/src/core/debug/__assert/tokenizer.hpp"
+    },
+    "lib/src/core/debug/__assert/utils.cpp": {
+      "sha256": "8640c956267a44355107f380cf1483ba2ca391e399f9f723f2ca87c04d71aa2d",
+      "source": "azoth/lib/src/core/debug/__assert/utils.cpp"
+    },
+    "lib/src/core/debug/__assert/utils.hpp": {
+      "sha256": "fff2350d4c856d35408beedacb59d2a8719b6032b0519929d777ae264280455a",
+      "source": "azoth/lib/src/core/debug/__assert/utils.hpp"
+    },
+    "lib/src/core/debug/cpptrace.cmake": {
+      "sha256": "f8427762ef377b8fcba8e800fce96c4550c2587a792b2eb6c36dee27f282eccf",
+      "source": "azoth/lib/src/core/debug/cpptrace.cmake"
+    },
+    "lib/src/core/debug/crash_report.cpp": {
+      "sha256": "de99843ebe0d4950a086cbaacafc163c6c2819cc849962a7f4c59242d1e9e8ad",
+      "source": "azoth/lib/src/core/debug/crash_report.cpp"
+    },
+    "lib/src/core/debug/signal_safe_io.cpp": {
+      "sha256": "565b2aebd0060eecb61b1316a8f1b1ce3af46e2b1d1547f6d18cb83c82827022",
+      "source": "azoth/lib/src/core/debug/signal_safe_io.cpp"
+    },
+    "lib/src/core/delegates/event.cpp": {
+      "sha256": "f421ec398c5f148603e34576d3e455bc774284360d2539e5107774968214c64b",
+      "source": "azoth/lib/src/core/delegates/event.cpp"
+    },
+    "lib/src/core/diagnostics/fmt-cstdlib-include.patch": {
+      "sha256": "df8b226068ca6a6e2ee5973968f5926eaf857df6dca0167f4718ac973e630e87",
+      "source": "azoth/lib/src/core/diagnostics/fmt-cstdlib-include.patch"
+    },
+    "lib/src/core/diagnostics/fmt.cmake": {
+      "sha256": "a0423b4d6f1c3f68a8d6ffffc47e11113c87a71df83f9109869f50cec1be34f5",
+      "source": "azoth/lib/src/core/diagnostics/fmt.cmake"
+    },
+    "lib/src/core/diagnostics/log.cpp": {
+      "sha256": "8f49a1322af0d173f2377b7d161d471a144b6ebafe98cdae6f9ca0f3a904d122",
+      "source": "azoth/lib/src/core/diagnostics/log.cpp"
+    },
+    "lib/src/core/diagnostics/print_output.cpp": {
+      "sha256": "f93925fc8cdb97f608cbec00e80df8700af43f000c2fb41151da663a5069f368",
+      "source": "azoth/lib/src/core/diagnostics/print_output.cpp"
+    },
+    "lib/src/core/math/__internal/concepts.hpp": {
+      "sha256": "b982fe6be86b28ccb17e0847287a0519ca3ee79ae0bf3a183931862fe9d72a5c",
+      "source": "azoth/lib/src/core/math/__internal/concepts.hpp"
+    },
+    "lib/src/core/math/__internal/gpu.hpp": {
+      "sha256": "5c92eab171c41af5eee426ddad9062ebb06e07c6a2c4f6217b998f3ff1134f74",
+      "source": "azoth/lib/src/core/math/__internal/gpu.hpp"
+    },
+    "lib/src/core/math/batch/kernels.cpp": {
+      "sha256": "bc1c7f4db7fc19208ad97885543fd148b432457eab20d89b2eb3d69006df9ff5",
+      "source": "azoth/lib/src/core/math/batch/kernels.cpp"
+    },
+    "lib/src/core/math/batch/transform_points_amx.hpp": {
+      "sha256": "16d185c73a358e744b4edd618f94cf1d9e00b0befdbb7700c8fe74608f527c93",
+      "source": "azoth/lib/src/core/math/batch/transform_points_amx.hpp"
+    },
+    "lib/src/core/math/ccmath.cmake": {
+      "sha256": "79cb9bcaaf00493f0d7fdc39f6616402a78950050803a84ae78ba4b7dffbf9a3",
+      "source": "azoth/lib/src/core/math/ccmath.cmake"
+    },
+    "lib/src/core/memory/alloc.cpp": {
+      "sha256": "ccd9527b59e0947ffa16911a0f863b828534a1b78ba466852a3f93c709ac31c9",
+      "source": "azoth/lib/src/core/memory/alloc.cpp"
+    },
+    "lib/src/core/memory/arena.cpp": {
+      "sha256": "25eafc9aab486c5b44b3dd5ac787b79606cef845a48539c4061ccb253611d74d",
+      "source": "azoth/lib/src/core/memory/arena.cpp"
+    },
+    "lib/src/core/memory/arena_block.cpp": {
+      "sha256": "cf9597a048c8aadb5504fa00cd13e5d725c99b876f0519db4927056e859d69a0",
+      "source": "azoth/lib/src/core/memory/arena_block.cpp"
+    },
+    "lib/src/core/memory/linear_arena.cpp": {
+      "sha256": "5e72e1d1ddea9608f28cb8171beed02e1b90bb631a749078edb9022f07c7005a",
+      "source": "azoth/lib/src/core/memory/linear_arena.cpp"
+    },
+    "lib/src/core/memory/mmap.cpp": {
+      "sha256": "d8004b08fbc2cbc058081aaaf323dabcacf054647f0ac89524cafddea2cdd5af",
+      "source": "azoth/lib/src/core/memory/mmap.cpp"
+    },
+    "lib/src/core/memory/resource_allocator.cpp": {
+      "sha256": "54239cfba670d6811bad64fe207f9c2cbebf68b97d45f8d347c48adf01b740e1",
+      "source": "azoth/lib/src/core/memory/resource_allocator.cpp"
+    },
+    "lib/src/core/memory/tagged_heap.cpp": {
+      "sha256": "7e49ed5932e7caaf8e2698f036175caaac5385e2f8cd187b79e230389a30a89f",
+      "source": "azoth/lib/src/core/memory/tagged_heap.cpp"
+    },
+    "lib/src/core/platform/arguments.cpp": {
+      "sha256": "31da1ab48d347287f60666adf530df1303f2526a3b88d452bebbec58ddc3e27a",
+      "source": "azoth/lib/src/core/platform/arguments.cpp"
+    },
+    "lib/src/core/platform/atomic_write.cpp": {
+      "sha256": "ee28fb29f8efa435cdfac9a2a17b80cb84fc7df333707b8df3d1839af2085a56",
+      "source": "azoth/lib/src/core/platform/atomic_write.cpp"
+    },
+    "lib/src/core/platform/command_line.cpp": {
+      "sha256": "dbc775a296855e74c186c87f9dcb98ec957bc83daefd3088efbcc21c82456b57",
+      "source": "azoth/lib/src/core/platform/command_line.cpp"
+    },
+    "lib/src/core/platform/cpu_features.cpp": {
+      "sha256": "c5124985466ffe9798cc2ab11add234ac282edcae8f959f0e4b37c4cc08c9942",
+      "source": "azoth/lib/src/core/platform/cpu_features.cpp"
+    },
+    "lib/src/core/platform/cpu_features_arm.hpp": {
+      "sha256": "c8b87b62251ae0bf475da1ffab50f31951fcd50454ce25901c423c732bf8c5f4",
+      "source": "azoth/lib/src/core/platform/cpu_features_arm.hpp"
+    },
+    "lib/src/core/platform/cpu_features_x86.hpp": {
+      "sha256": "5e12028fa17269790827e080d7fcdea3aabd11d4d8def7b13a184e0ad1829df7",
+      "source": "azoth/lib/src/core/platform/cpu_features_x86.hpp"
+    },
+    "lib/src/core/platform/cpuid_x86.hpp": {
+      "sha256": "aaf5cf35ca4d0a71bf6d9ada4d772df52eb96f8d82e46d86b76145ca8f143bfb",
+      "source": "azoth/lib/src/core/platform/cpuid_x86.hpp"
+    },
+    "lib/src/core/platform/env.cpp": {
+      "sha256": "929732083d167ae8d2cccaf74861dceaa73b0ba9341706cd18541bed074c4be3",
+      "source": "azoth/lib/src/core/platform/env.cpp"
+    },
+    "lib/src/core/platform/env_entries.cpp": {
+      "sha256": "618fb347cda4cfce5950fd290e4111f0d14b36c739cabf887fc8680ff6d0abee",
+      "source": "azoth/lib/src/core/platform/env_entries.cpp"
+    },
+    "lib/src/core/platform/executable_path.cpp": {
+      "sha256": "94ba1df43228c4f4b1e09883b67e53368311a3178436cb9bc11f6edc3027b103",
+      "source": "azoth/lib/src/core/platform/executable_path.cpp"
+    },
+    "lib/src/core/platform/read_file.cpp": {
+      "sha256": "b93908b4feaf0ba1d578e98eaba0660252e97f48c35474d0b9f5552ae198577e",
+      "source": "azoth/lib/src/core/platform/read_file.cpp"
+    },
+    "lib/src/core/platform/rename_file.cpp": {
+      "sha256": "f77bb4535f5503361434bfdf887692819d5176bdcb2b7ec1e9fb3929a3ea7734",
+      "source": "azoth/lib/src/core/platform/rename_file.cpp"
+    },
+    "lib/src/core/platform/resource_path.cpp": {
+      "sha256": "55bbc5de1f315d567760c2aab439d8d842614adebce2f7d2aee35e79874d1f3d",
+      "source": "azoth/lib/src/core/platform/resource_path.cpp"
+    },
+    "lib/src/core/platform/secure_random.cpp": {
+      "sha256": "0524c342c005588c3123fa95e97e7a4ddcade5d3dcd928c3c2241f60fa5fd9cf",
+      "source": "azoth/lib/src/core/platform/secure_random.cpp"
+    },
+    "lib/src/core/platform/sync_to_storage.cpp": {
+      "sha256": "a798af5c20b83280f45228c749403a320b2ad48479482e825452408cb22d4d31",
+      "source": "azoth/lib/src/core/platform/sync_to_storage.cpp"
+    },
+    "lib/src/core/platform/tsc_clock.cmake": {
+      "sha256": "5bd055a1c05b3a6982d361ae2db71cf2b7186b6916b81ab267237b65abb9484d",
+      "source": "azoth/lib/src/core/platform/tsc_clock.cmake"
+    },
+    "lib/src/core/platform/tsc_clock.cpp": {
+      "sha256": "2853c1972882f4f27144db4b31fd0030a863576c152440e62bc9839b5a70f8b9",
+      "source": "azoth/lib/src/core/platform/tsc_clock.cpp"
+    },
+    "lib/src/core/platform/tsc_frequency_x86.hpp": {
+      "sha256": "bea9fec25d17e07d4e285cd23789090958be6f858577a7645bbc39b3078ed232",
+      "source": "azoth/lib/src/core/platform/tsc_frequency_x86.hpp"
+    },
+    "lib/src/core/platform/user_state_dir.cpp": {
+      "sha256": "457321b53b59965fa4fd192cc3d4769fc21e05d63cc3a16dcd20c056df54517f",
+      "source": "azoth/lib/src/core/platform/user_state_dir.cpp"
+    },
+    "lib/src/core/platform/utf8_path.cpp": {
+      "sha256": "ed2878b4c8c2a71c4a53b77ba0545afb25b50107ffd7f036d7e32aca55da280a",
+      "source": "azoth/lib/src/core/platform/utf8_path.cpp"
+    },
+    "lib/src/core/profiling.cpp": {
+      "sha256": "008c685eaccc95753c34871776396bc1fb97ec713dbf5c5f1671860ca2d494b3",
+      "source": "azoth/lib/src/core/profiling.cpp"
+    },
+    "lib/src/core/stl/bit_vector.cpp": {
+      "sha256": "59a63fdacaffd1fdd931f70bf5005d2b0c54ce38d80fb0b2e6a44bbb9ce7d582",
+      "source": "azoth/lib/src/core/stl/bit_vector.cpp"
+    },
+    "lib/src/core/stl/bytes.cpp": {
+      "sha256": "d3c3af54d01ff505f03e08e20e11c6d8f164267cda5a8fa89209ad90dc6a63fb",
+      "source": "azoth/lib/src/core/stl/bytes.cpp"
+    },
+    "lib/src/core/stl/hazard_pointer.cpp": {
+      "sha256": "5725bd2976d5841882cc3773124c7264c8b1fbc65b69bb43eddb9048dfc3c60e",
+      "source": "azoth/lib/src/core/stl/hazard_pointer.cpp"
+    },
+    "lib/src/core/stl/spsc_ring.cpp": {
+      "sha256": "650fb71b5a8ec39f968dcbf2b6f9d7feeafa82edcb02c28c0eb267cb0ec93d7b",
+      "source": "azoth/lib/src/core/stl/spsc_ring.cpp"
+    },
+    "lib/src/core/stl/string_interner.cpp": {
+      "sha256": "e12ab833bbb4004fcf28230de2df684f1b0e1a5b4efef87c42fbf615918f7040",
+      "source": "azoth/lib/src/core/stl/string_interner.cpp"
+    },
+    "lib/src/core/stl/variant.cpp": {
+      "sha256": "94000ca17fa3f5ca15746e3eccbf9bc29aee529e52cd39a1fc6ac847f389357f",
+      "source": "azoth/lib/src/core/stl/variant.cpp"
+    },
+    "lib/src/core/subsystem/subsystem_host.cpp": {
+      "sha256": "28549e22b78570a274fb604bb537d1d35fc15d5fdbd81a3da2aae1d33b4b9c87",
+      "source": "azoth/lib/src/core/subsystem/subsystem_host.cpp"
+    },
+    "tests/atomic/CMakeLists.txt": {
+      "sha256": "fb543e71da685b1bd833e92ce09533cb5e870d547c3f383460c336239c5b0c96",
+      "source": "azoth/packages/libs/core/tests/atomic/CMakeLists.txt"
+    },
+    "tests/atomic/backend_test.cpp": {
+      "sha256": "1cfd98c86002e50fb6bb925fc8bcaa752ebc52a850854d371f07c341229d093b",
+      "source": "azoth/tests/atomic/backend_test.cpp"
+    },
+    "tests/atomic/c_api_cxx_test.cpp": {
+      "sha256": "4afdbf7d1bb15774ec0b793bd7481db91ebb984098aa8e29f578b00da2f67e44",
+      "source": "azoth/tests/atomic/c_api_cxx_test.cpp"
+    },
+    "tests/atomic/c_api_linkage.c": {
+      "sha256": "9e9a58deae4f5199488bc46e00370560e3c52b6cfc9d3151b2810b6afe624727",
+      "source": "azoth/tests/atomic/c_api_linkage.c"
+    },
+    "tests/atomic/c_api_linkage.cpp": {
+      "sha256": "b2f1d21308d5c282605b50673eaf3256a5bca6b8b428f1771bcc7171078867eb",
+      "source": "azoth/tests/atomic/c_api_linkage.cpp"
+    },
+    "tests/atomic/c_api_linkage.h": {
+      "sha256": "4eaa4e4d6752951a3a5583d9c2e2e53f5de7c8c4e8547e2f9c3d08878f98797d",
+      "source": "azoth/tests/atomic/c_api_linkage.h"
+    },
+    "tests/atomic/c_api_test.c": {
+      "sha256": "e178c8f15626559a37a35660dbdd7aa53dd7ee059ca8e4d23a4e1d67a436a0a9",
+      "source": "azoth/tests/atomic/c_api_test.c"
+    },
+    "tests/atomic/c_header_test.c": {
+      "sha256": "0327e6407a7536ca12ee6b5af4d759c111dd73774cacea7cc1bad452f104c8b7",
+      "source": "azoth/tests/atomic/c_header_test.c"
+    },
+    "tests/atomic/compiler_boundary.cpp": {
+      "sha256": "df075f6823d386a4d6d46633f2b618691cebbc65be282616ac7f4e7793f1cd7b",
+      "source": "azoth/tests/atomic/compiler_boundary.cpp"
+    },
+    "tests/atomic/compiler_escape.c": {
+      "sha256": "3ec6398edbe59810583b8a4c8c60ff42a1572d3f836b7e9b173ff30e00f1f463",
+      "source": "azoth/tests/atomic/compiler_escape.c"
+    },
+    "tests/atomic/cxx_test.cpp": {
+      "sha256": "eff3534ae5703d0c44b133bbcad37645b9d90b159bea621b7dd95ff4f5897c24",
+      "source": "azoth/tests/atomic/cxx_test.cpp"
+    },
+    "tests/atomic/lifetime_test.cpp": {
+      "sha256": "fa536c4928ef1f736054756f1043c44425e50d7bf0c0c7166895908cbc9f70e1",
+      "source": "azoth/tests/atomic/lifetime_test.cpp"
+    },
+    "tests/atomic/spin_lock_test.cpp": {
+      "sha256": "7ad83cf7607f3d8eb37e7af5251a6a2310f18ebf1642069c115eb98df7dd8394",
+      "source": "azoth/tests/atomic/spin_lock_test.cpp"
+    },
+    "tests/core/arena_tests.cpp": {
+      "sha256": "d24165b7cfdd6ebaa929d6705744aa101ac22d7a886fea3e95d7ef74ef5b8c08",
+      "source": "azoth/tests/core/arena_tests.cpp"
+    },
+    "tests/core/arguments_capture_tests.cpp": {
+      "sha256": "38739d94fa7c43d74ed5da8c8fc3e7b580115dbd61e8d6c0b9e6353e565f4264",
+      "source": "azoth/tests/core/arguments_capture_tests.cpp"
+    },
+    "tests/core/arguments_guard_tests.cpp": {
+      "sha256": "2758bc888a9a615afc34130384d8d1a79af307abd73e90b6c7341356a6ad7bc6",
+      "source": "azoth/tests/core/arguments_guard_tests.cpp"
+    },
+    "tests/core/arguments_tests.cpp": {
+      "sha256": "3aba13b7a42738f76ef136a4d35c90a04ceeddd3b5baa76e1921a4954265aaec",
+      "source": "azoth/tests/core/arguments_tests.cpp"
+    },
+    "tests/core/arguments_unicode_tests.cpp": {
+      "sha256": "762cc8bbcb7653d037129dcf8b4c0bd83d2564da47beafd8355bed3aa686de67",
+      "source": "azoth/tests/core/arguments_unicode_tests.cpp"
+    },
+    "tests/core/array_tests.cpp": {
+      "sha256": "1aec4326842f3ec9f84ddb9c0b2e201428b75eb76c0f55f2f55eb8f0266397d1",
+      "source": "azoth/tests/core/array_tests.cpp"
+    },
+    "tests/core/assert_tests.cpp": {
+      "sha256": "190d4d741804b99c040099a28772a1e9d64872297d0214c4db655441c77e117f",
+      "source": "azoth/tests/core/assert_tests.cpp"
+    },
+    "tests/core/bit_vector_tests.cpp": {
+      "sha256": "58cf49ac04d12baa804ab0d7dd7beee2d97b3daa8af348bbc36950c4d0a5d0c1",
+      "source": "azoth/tests/core/bit_vector_tests.cpp"
+    },
+    "tests/core/bounds_tests.cpp": {
+      "sha256": "906ae63c6c1412ab644757babdddbaa5f4c6b962c5f645f0d3ac487a4c55178a",
+      "source": "azoth/tests/core/bounds_tests.cpp"
+    },
+    "tests/core/compressed_pair_tests.cpp": {
+      "sha256": "437f8fbaac0fa415cb0307da0aa9b936dcea83ccfc7db47724b2917d3259188a",
+      "source": "azoth/tests/core/compressed_pair_tests.cpp"
+    },
+    "tests/core/compressed_tuple_tests.cpp": {
+      "sha256": "e94a2dea4410197a4c9cdc454bb002f7ce221ae678cfb7c8875b635268bf61c1",
+      "source": "azoth/tests/core/compressed_tuple_tests.cpp"
+    },
+    "tests/core/core_tests.cpp": {
+      "sha256": "4b2468d774f3edfd002abb84a9bfb6bc06605a59740de00484dd4846507d16c9",
+      "source": "azoth/tests/core/core_tests.cpp"
+    },
+    "tests/core/cstring_view_regression_tests.cpp": {
+      "sha256": "9bdfc3efbb1ee881c7a233337c666d2c5bf25f8f768516c6ae055b94783f7729",
+      "source": "azoth/tests/core/cstring_view_regression_tests.cpp"
+    },
+    "tests/core/cstring_view_tests.cpp": {
+      "sha256": "a68e80449b8fdedecda68f9a1deaacdd927dd8d0369b01c6415867b74b2c46c9",
+      "source": "azoth/tests/core/cstring_view_tests.cpp"
+    },
+    "tests/core/delegate_tests.cpp": {
+      "sha256": "0f6dce548ffa8b2b3417f8dad052ba08f3dc574bb84319b777aab4f0b68a35cb",
+      "source": "azoth/tests/core/delegate_tests.cpp"
+    },
+    "tests/core/env_tests.cpp": {
+      "sha256": "a3c2fbfef793b9e3ea3202e494bb4e29cb982a1bca97b5020ce156973df2e046",
+      "source": "azoth/tests/core/env_tests.cpp"
+    },
+    "tests/core/flat_hash_tests.cpp": {
+      "sha256": "03cb6a1e44c2c6f0f2fed4db1294bf36010048f6197746c555cf396f6fdc8ac6",
+      "source": "azoth/tests/core/flat_hash_tests.cpp"
+    },
+    "tests/core/hazard_pointer_tests.cpp": {
+      "sha256": "e12b06412dd792b80ad9ca9f949470acad18565c9285c98d5f92980ee0399f8b",
+      "source": "azoth/tests/core/hazard_pointer_tests.cpp"
+    },
+    "tests/core/inplace_vector_tests.cpp": {
+      "sha256": "12fa6d1018c29304f64f730cad961ce6676174e0e34b02b8327bdf65381a7054",
+      "source": "azoth/tests/core/inplace_vector_tests.cpp"
+    },
+    "tests/core/log_tests.cpp": {
+      "sha256": "af37572144ee1065bbbfbb221d81c2189c9c88678b9e67de213e658d98e5660c",
+      "source": "azoth/tests/core/log_tests.cpp"
+    },
+    "tests/core/logging_core_tests.cpp": {
+      "sha256": "85e4766aec7a107106d8d5df4f60b2f136d7956221fda2ea04de64f593ec5de7",
+      "source": "azoth/tests/core/logging_core_tests.cpp"
+    },
+    "tests/core/mat4_inverse_tests.cpp": {
+      "sha256": "17caeae1097814a23f675e4316c48248103075b7eb42c8e5ace6aed92553d730",
+      "source": "azoth/tests/core/mat4_inverse_tests.cpp"
+    },
+    "tests/core/math_neon_shuffle_probe_tests.cpp": {
+      "sha256": "408bed954c25cf169d06bf61076fe0848600f5c27d2539ee59aa2ec5994d0017",
+      "source": "azoth/tests/core/math_neon_shuffle_probe_tests.cpp"
+    },
+    "tests/core/math_type_headers_intrinsics_probe.cpp": {
+      "sha256": "8b32df676c29544402c5a20bdf1deab05057a7cbcfbbed5638d41cd7909149ee",
+      "source": "azoth/tests/core/math_type_headers_intrinsics_probe.cpp"
+    },
+    "tests/core/math_type_headers_intrinsics_tests.cpp": {
+      "sha256": "c39de3ba0cb2571bb46ae17823aa76137412e4a87d65eda08c36ff0a705cd6d1",
+      "source": "azoth/tests/core/math_type_headers_intrinsics_tests.cpp"
+    },
+    "tests/core/math_type_headers_probe.cpp": {
+      "sha256": "7b686a6c64e3c86b271f63263addb95d302887e43fc93c97e510a4659981c522",
+      "source": "azoth/tests/core/math_type_headers_probe.cpp"
+    },
+    "tests/core/math_type_headers_probe.hpp": {
+      "sha256": "983c73b6b937d865feaa051ee26ccd23c58f188846e86a59b581e45cb0670c72",
+      "source": "azoth/tests/core/math_type_headers_probe.hpp"
+    },
+    "tests/core/math_type_headers_tests.cpp": {
+      "sha256": "844a857a690153f1edbd1b0849a6904f9e378c59e2b6ceb97a24cf6a5df85d60",
+      "source": "azoth/tests/core/math_type_headers_tests.cpp"
+    },
+    "tests/core/matrix_stack_tests.cpp": {
+      "sha256": "d3f2b44e876b0f7b48bfc825621854b145066d40bb7699c7d7851b4dd8626698",
+      "source": "azoth/tests/core/matrix_stack_tests.cpp"
+    },
+    "tests/core/memory_pool_tests.cpp": {
+      "sha256": "a5b9ef74c1dfce074f764a50a9f226326ef49765a61983df9d33844900dcf497",
+      "source": "azoth/tests/core/memory_pool_tests.cpp"
+    },
+    "tests/core/platform_tests.cpp": {
+      "sha256": "133493e424104ecab837a5b2e5d48bd9d09177ce9e5cb6e82dfaa248105b5e5d",
+      "source": "azoth/tests/core/platform_tests.cpp"
+    },
+    "tests/core/print_tests.cpp": {
+      "sha256": "8ea0f0e92cb256cb09df6ff5fbac1e33bf27e03a58a19b165aaeb5a17f9ef2ba",
+      "source": "azoth/tests/core/print_tests.cpp"
+    },
+    "tests/core/profiling_tests.cpp": {
+      "sha256": "869cb314826aa4dca6cc62324206f211c79e4cdb99c092e0269ffecd4ad3bb8e",
+      "source": "azoth/tests/core/profiling_tests.cpp"
+    },
+    "tests/core/sanitizers_tests.cpp": {
+      "sha256": "014ea99fbca9f6bac9aca1da82e440899c0345576d7632a36d840c9e2963d4c4",
+      "source": "azoth/tests/core/sanitizers_tests.cpp"
+    },
+    "tests/core/slot_map_tests.cpp": {
+      "sha256": "aa9dd0e89df63ad352d5075dc88aac5ec30608f1999c37ca9bd5258394951349",
+      "source": "azoth/tests/core/slot_map_tests.cpp"
+    },
+    "tests/core/small_vector_tests.cpp": {
+      "sha256": "f5a53577221a694126acb196b889cd4e45b52e6a16b850ee900f1047a1e8d908",
+      "source": "azoth/tests/core/small_vector_tests.cpp"
+    },
+    "tests/core/sparse_set_tests.cpp": {
+      "sha256": "187247a7fdf7c5c6e371b03e82658b2d34597384af15825c36df01f45366eb4f",
+      "source": "azoth/tests/core/sparse_set_tests.cpp"
+    },
+    "tests/core/state_dir_tests.cpp": {
+      "sha256": "fc1b86b764d486feef8fa74e1cdb92073f9c8f6afa3b9575d88333e112fbe084",
+      "source": "azoth/tests/core/state_dir_tests.cpp"
+    },
+    "tests/core/static_string_tests.cpp": {
+      "sha256": "01e867732f2423d41b1dc3dd33b1559560fcd3c49ad00100c39713134f4c9ebf",
+      "source": "azoth/tests/core/static_string_tests.cpp"
+    },
+    "tests/core/stl_align_tests.cpp": {
+      "sha256": "231f159dbe5387fc51118b2fadfa5af68c1f56d03cbd6b58bf2b40f98706f526",
+      "source": "azoth/tests/core/stl_align_tests.cpp"
+    },
+    "tests/core/stl_ascii_tests.cpp": {
+      "sha256": "6f2ec692b662f432edefdb55d80bb1806c54641bded37a8a13bf6b57670a0785",
+      "source": "azoth/tests/core/stl_ascii_tests.cpp"
+    },
+    "tests/core/string_interner_tests.cpp": {
+      "sha256": "541c1fe2d3ebdb34cc4f643e7728c4efcc775818e208d0c5669c7eb6fcf220fa",
+      "source": "azoth/tests/core/string_interner_tests.cpp"
+    },
+    "tests/core/string_tests.cpp": {
+      "sha256": "acdad4eb7c9b4a3f1a44f460508e8a52f555ee33b5a29ed4dbc0265f85198c72",
+      "source": "azoth/tests/core/string_tests.cpp"
+    },
+    "tests/core/stubs/valgrind/helgrind.h": {
+      "sha256": "0f5389cb0ce9201db54f23f8edcf354eccbe78a792a731a10000bf0c752b31e9",
+      "source": "azoth/tests/core/stubs/valgrind/helgrind.h"
+    },
+    "tests/core/stubs/valgrind/valgrind.h": {
+      "sha256": "ffb82e2697654d23cbae74d938aecbeb1db5d8bc857315ada99de837789c0d98",
+      "source": "azoth/tests/core/stubs/valgrind/valgrind.h"
+    },
+    "tests/core/tagged_heap_tests.cpp": {
+      "sha256": "c18e05da90e0b44ce594ea123b05190986fa2029e71215c72cef14511d391a2f",
+      "source": "azoth/tests/core/tagged_heap_tests.cpp"
+    },
+    "tests/core/unchecked_access_tests.cpp": {
+      "sha256": "e34538f8baca536fe61fe1febe0b0d68cd563b21122bc871bc4ce6761ac487a0",
+      "source": "azoth/tests/core/unchecked_access_tests.cpp"
+    },
+    "tests/core/valgrind_enabled.cpp": {
+      "sha256": "b0a009f4e1f19cc044df18cd5881b7f2362b861820580bfb0379659c07b40949",
+      "source": "azoth/tests/core/valgrind_enabled.cpp"
+    },
+    "tests/core/variant_regression_tests.cpp": {
+      "sha256": "8cd6cd8e1dd6219e3828e7427b4c2bad29f6ca338f466d89378988aba755aba7",
+      "source": "azoth/tests/core/variant_regression_tests.cpp"
+    },
+    "tests/core/variant_tests.cpp": {
+      "sha256": "ebd7a585ecf5aeccd7299ea8f69e5a448974b703e9006351a77ddb54dc2d942d",
+      "source": "azoth/tests/core/variant_tests.cpp"
+    },
+    "tests/core/vector_tests.cpp": {
+      "sha256": "31537e2f220ac7a9c2ff56226515f7be8ba569976963aee7d84313074a5b5c34",
+      "source": "azoth/tests/core/vector_tests.cpp"
+    },
+    "tests/export/abi_c_compile.c": {
+      "sha256": "76fe50e9f94a01fbcd60b09784649a33d9768d5fea85ea425fb19e91b07f3356",
+      "source": "azoth/tests/export/abi_c_compile.c"
+    },
+    "tests/export/module_abi_tests.cpp": {
+      "sha256": "fae9a9f4b8d9a5ed2eac70ca385ac5726ae97037c20d098817a4029685c0eeb4",
+      "source": "azoth/tests/export/module_abi_tests.cpp"
+    },
+    "tests/test_support/apple_signpost_test_support.hpp": {
+      "sha256": "5b131ca773b50af52148ec5dc76b7bb631677730b2bf90e18a4785d5870c5002",
+      "source": "azoth/tests/test_support/apple_signpost_test_support.hpp"
+    },
+    "tests/test_support/os/log.h": {
+      "sha256": "6817903e491a5cb551eed0c664a092ce9541cc722443a8c649a0a7a9c7e441fd",
+      "source": "azoth/tests/test_support/os/log.h"
+    },
+    "tests/test_support/os/signpost.h": {
+      "sha256": "51e29f40c4d648165a42036d9320a8588f15d4748632ada589794d8909518b2a",
+      "source": "azoth/tests/test_support/os/signpost.h"
+    },
+    "tests/test_support/sync_order.hpp": {
+      "sha256": "2aa0662ffaad952d5bfdce0c7fc00b5dd72fdb4f2967c276552110656494e402",
+      "source": "azoth/tests/test_support/sync_order.hpp"
+    },
+    "tests/test_support/sync_order_interpose.cpp": {
+      "sha256": "a9d7c538ad0a49c684f4ff214485640671a715705f388ddc8d315d093e0d43f0",
+      "source": "azoth/tests/test_support/sync_order_interpose.cpp"
+    },
+    "tests/test_support/temp_directory.hpp": {
+      "sha256": "98ab31e02d7db7c323ad58b1f11764abe100aed543f968da6ed9e4b53263ca71",
+      "source": "azoth/tests/test_support/temp_directory.hpp"
+    }
+  },
+  "build": {
+    "HEADERS": [
+      "azoth/core/ascii.hpp",
+      "azoth/core/atomic/cc/atomic.h",
+      "azoth/core/atomic/cc/bool.h",
+      "azoth/core/atomic/cc/config.h",
+      "azoth/core/atomic/cc/fence.h",
+      "azoth/core/atomic/cc/flag.h",
+      "azoth/core/atomic/cc/generic.h",
+      "azoth/core/atomic/cc/integer.h",
+      "azoth/core/atomic/cc/order.h",
+      "azoth/core/atomic/cc/pointer.h",
+      "azoth/core/atomic/cc/types.h",
+      "azoth/core/atomic/min_max.hpp",
+      "azoth/core/atomic/padded.hpp",
+      "azoth/core/atomic/shared.hpp",
+      "azoth/core/atomic/spin_lock.hpp",
+      "azoth/core/atomic/wait.hpp",
+      "azoth/core/debug/__assert/assert-macros.hpp",
+      "azoth/core/debug/__assert/expression-decomposition.hpp",
+      "azoth/core/debug/__assert/is_specialization_of.hpp",
+      "azoth/core/debug/__assert/platform.hpp",
+      "azoth/core/debug/__assert/stringification.hpp",
+      "azoth/core/debug/__assert/utilities.hpp",
+      "azoth/core/debug/assert.hpp",
+      "azoth/core/debug/bounds.hpp",
+      "azoth/core/debug/crash_report.hpp",
+      "azoth/core/debug/reporter_args.hpp",
+      "azoth/core/debug/sanitizers.hpp",
+      "azoth/core/debug/signal_safe_io.hpp",
+      "azoth/core/debug/valgrind.hpp",
+      "azoth/core/delegates/delegate.hpp",
+      "azoth/core/delegates/event.hpp",
+      "azoth/core/delegates/fixed_delegate.hpp",
+      "azoth/core/delegates/function_ref.hpp",
+      "azoth/core/delegates/unique_delegate.hpp",
+      "azoth/core/diagnostics/__print/print_format.hpp",
+      "azoth/core/diagnostics/__print/print_output.hpp",
+      "azoth/core/diagnostics/__print/print_value.hpp",
+      "azoth/core/diagnostics/log.hpp",
+      "azoth/core/diagnostics/log_sink.hpp",
+      "azoth/core/diagnostics/log_sinks.hpp",
+      "azoth/core/diagnostics/print.hpp",
+      "azoth/core/export/api.hpp",
+      "azoth/core/export/module_abi.h",
+      "azoth/core/math/__detail/mat4_inverse.hpp",
+      "azoth/core/math/__detail/matrix_math.hpp",
+      "azoth/core/math/__detail/scalar_math.hpp",
+      "azoth/core/math/__internal/impl/mat3_conversions.inl",
+      "azoth/core/math/__internal/impl/mat4_conversions.inl",
+      "azoth/core/math/__internal/impl/quat_conversions.inl",
+      "azoth/core/math/__internal/impl/vec2_conversions.inl",
+      "azoth/core/math/__internal/impl/vec3_conversions.inl",
+      "azoth/core/math/__internal/impl/vec3i_conversions.inl",
+      "azoth/core/math/__internal/impl/vec4_conversions.inl",
+      "azoth/core/math/__internal/impl/vec4i_conversions.inl",
+      "azoth/core/math/__internal/packing.hpp",
+      "azoth/core/math/__internal/types/mat3.hpp",
+      "azoth/core/math/__internal/types/mat4.hpp",
+      "azoth/core/math/aabb.hpp",
+      "azoth/core/math/batch/kernels.hpp",
+      "azoth/core/math/batch/soa.hpp",
+      "azoth/core/math/common.hpp",
+      "azoth/core/math/frustum.hpp",
+      "azoth/core/math/fwd.hpp",
+      "azoth/core/math/half.hpp",
+      "azoth/core/math/mat3.hpp",
+      "azoth/core/math/mat4.hpp",
+      "azoth/core/math/matrix_stack.hpp",
+      "azoth/core/math/obb.hpp",
+      "azoth/core/math/plane.hpp",
+      "azoth/core/math/projection.hpp",
+      "azoth/core/math/quat.hpp",
+      "azoth/core/math/ray.hpp",
+      "azoth/core/math/simd/mat4f_simd.hpp",
+      "azoth/core/math/simd/vec4d_simd.hpp",
+      "azoth/core/math/simd/vec4f_simd.hpp",
+      "azoth/core/math/sphere.hpp",
+      "azoth/core/math/transform.hpp",
+      "azoth/core/math/vec2.hpp",
+      "azoth/core/math/vec3.hpp",
+      "azoth/core/math/vec3i.hpp",
+      "azoth/core/math/vec4.hpp",
+      "azoth/core/math/vec4i.hpp",
+      "azoth/core/memory/alloc.hpp",
+      "azoth/core/memory/arena.hpp",
+      "azoth/core/memory/arena_block.hpp",
+      "azoth/core/memory/frame_allocator.hpp",
+      "azoth/core/memory/is_sufficiently_aligned.hpp",
+      "azoth/core/memory/linear_arena.hpp",
+      "azoth/core/memory/memory_pool.hpp",
+      "azoth/core/memory/mmap.hpp",
+      "azoth/core/memory/owner.hpp",
+      "azoth/core/memory/resource_allocator.hpp",
+      "azoth/core/memory/tagged_heap.hpp",
+      "azoth/core/platform/__detail/tsc_config.inl",
+      "azoth/core/platform/__detail/tsc_scale.hpp",
+      "azoth/core/platform/arguments.hpp",
+      "azoth/core/platform/atomic_write.hpp",
+      "azoth/core/platform/command_line.hpp",
+      "azoth/core/platform/cpu_features.hpp",
+      "azoth/core/platform/darwin/amx.hpp",
+      "azoth/core/platform/env.hpp",
+      "azoth/core/platform/env_entries.hpp",
+      "azoth/core/platform/executable_path.hpp",
+      "azoth/core/platform/read_file.hpp",
+      "azoth/core/platform/rename_file.hpp",
+      "azoth/core/platform/resource_path.hpp",
+      "azoth/core/platform/secure_random.hpp",
+      "azoth/core/platform/sync_to_storage.hpp",
+      "azoth/core/platform/tsc_clock.hpp",
+      "azoth/core/platform/user_state_dir.hpp",
+      "azoth/core/platform/utf8_path.hpp",
+      "azoth/core/platform/win32/windows.hpp",
+      "azoth/core/profiling.hpp",
+      "azoth/core/stl/__detail/always_false.hpp",
+      "azoth/core/stl/__detail/ebo.hpp",
+      "azoth/core/stl/__detail/flat_hash_table.hpp",
+      "azoth/core/stl/__detail/string_find.hpp",
+      "azoth/core/stl/__detail/vector_base.hpp",
+      "azoth/core/stl/aligned_storage.hpp",
+      "azoth/core/stl/allocator.hpp",
+      "azoth/core/stl/array.hpp",
+      "azoth/core/stl/bit_vector.hpp",
+      "azoth/core/stl/bits.hpp",
+      "azoth/core/stl/bytes.hpp",
+      "azoth/core/stl/c_string.hpp",
+      "azoth/core/stl/compressed_pair.hpp",
+      "azoth/core/stl/compressed_tuple.hpp",
+      "azoth/core/stl/const_iterator.hpp",
+      "azoth/core/stl/cstring_view.hpp",
+      "azoth/core/stl/enum_flags.hpp",
+      "azoth/core/stl/fixed_string.hpp",
+      "azoth/core/stl/flat_hash_map.hpp",
+      "azoth/core/stl/flat_hash_set.hpp",
+      "azoth/core/stl/handle.hpp",
+      "azoth/core/stl/hash.hpp",
+      "azoth/core/stl/hazard_pointer.hpp",
+      "azoth/core/stl/inplace_vector.hpp",
+      "azoth/core/stl/little_endian.hpp",
+      "azoth/core/stl/manual_lifetime.hpp",
+      "azoth/core/stl/memory_resource.hpp",
+      "azoth/core/stl/retain_ptr.hpp",
+      "azoth/core/stl/scope_exit.hpp",
+      "azoth/core/stl/slot_map.hpp",
+      "azoth/core/stl/small_vector.hpp",
+      "azoth/core/stl/sparse_set.hpp",
+      "azoth/core/stl/spsc_ring.hpp",
+      "azoth/core/stl/static_string.hpp",
+      "azoth/core/stl/string.hpp",
+      "azoth/core/stl/string_interner.hpp",
+      "azoth/core/stl/unchecked_access.hpp",
+      "azoth/core/stl/variant.hpp",
+      "azoth/core/stl/vector.hpp",
+      "azoth/core/subsystem/subsystem.hpp",
+      "azoth/core/subsystem/subsystem_host.hpp",
+      "azoth/core/traits/is_specialization_of.hpp"
+    ],
+    "SOURCES": [
+      "core/ascii.cpp",
+      "core/atomic/cc/bool.cpp",
+      "core/atomic/cc/fence.cpp",
+      "core/atomic/cc/flag.cpp",
+      "core/atomic/cc/integer.cpp",
+      "core/atomic/cc/pointer.cpp",
+      "core/atomic/wait.cpp",
+      "core/debug/__assert/analysis.cpp",
+      "core/debug/__assert/assert.cpp",
+      "core/debug/__assert/paths.cpp",
+      "core/debug/__assert/platform.cpp",
+      "core/debug/__assert/printing.cpp",
+      "core/debug/__assert/stringification.cpp",
+      "core/debug/__assert/tokenizer.cpp",
+      "core/debug/__assert/utils.cpp",
+      "core/debug/crash_report.cpp",
+      "core/debug/signal_safe_io.cpp",
+      "core/delegates/event.cpp",
+      "core/diagnostics/log.cpp",
+      "core/diagnostics/print_output.cpp",
+      "core/math/batch/kernels.cpp",
+      "core/memory/alloc.cpp",
+      "core/memory/arena.cpp",
+      "core/memory/arena_block.cpp",
+      "core/memory/linear_arena.cpp",
+      "core/memory/mmap.cpp",
+      "core/memory/resource_allocator.cpp",
+      "core/memory/tagged_heap.cpp",
+      "core/platform/arguments.cpp",
+      "core/platform/atomic_write.cpp",
+      "core/platform/command_line.cpp",
+      "core/platform/cpu_features.cpp",
+      "core/platform/env.cpp",
+      "core/platform/env_entries.cpp",
+      "core/platform/executable_path.cpp",
+      "core/platform/read_file.cpp",
+      "core/platform/rename_file.cpp",
+      "core/platform/resource_path.cpp",
+      "core/platform/secure_random.cpp",
+      "core/platform/sync_to_storage.cpp",
+      "core/platform/tsc_clock.cpp",
+      "core/platform/user_state_dir.cpp",
+      "core/platform/utf8_path.cpp",
+      "core/profiling.cpp",
+      "core/stl/bit_vector.cpp",
+      "core/stl/bytes.cpp",
+      "core/stl/hazard_pointer.cpp",
+      "core/stl/spsc_ring.cpp",
+      "core/stl/string_interner.cpp",
+      "core/stl/variant.cpp",
+      "core/subsystem/subsystem_host.cpp"
+    ],
+    "PRIVATE_HEADERS": [
+      "core/atomic/cc/storage.hpp",
+      "core/debug/__assert/analysis.hpp",
+      "core/debug/__assert/common.hpp",
+      "core/debug/__assert/microfmt.hpp",
+      "core/debug/__assert/paths.hpp",
+      "core/debug/__assert/platform.hpp",
+      "core/debug/__assert/printing.hpp",
+      "core/debug/__assert/tokenizer.hpp",
+      "core/debug/__assert/utils.hpp",
+      "core/math/__internal/concepts.hpp",
+      "core/math/__internal/gpu.hpp",
+      "core/math/batch/transform_points_amx.hpp",
+      "core/platform/cpu_features_arm.hpp",
+      "core/platform/cpu_features_x86.hpp",
+      "core/platform/cpuid_x86.hpp",
+      "core/platform/tsc_frequency_x86.hpp"
+    ],
+    "TESTS": [
+      "atomic/backend_test.cpp",
+      "atomic/c_api_cxx_test.cpp",
+      "atomic/c_api_linkage.c",
+      "atomic/c_api_linkage.cpp",
+      "atomic/c_api_linkage.h",
+      "atomic/c_api_test.c",
+      "atomic/c_header_test.c",
+      "atomic/compiler_boundary.cpp",
+      "atomic/compiler_escape.c",
+      "atomic/cxx_test.cpp",
+      "atomic/lifetime_test.cpp",
+      "atomic/spin_lock_test.cpp",
+      "core/arena_tests.cpp",
+      "core/arguments_capture_tests.cpp",
+      "core/arguments_guard_tests.cpp",
+      "core/arguments_tests.cpp",
+      "core/arguments_unicode_tests.cpp",
+      "core/array_tests.cpp",
+      "core/assert_tests.cpp",
+      "core/bit_vector_tests.cpp",
+      "core/bounds_tests.cpp",
+      "core/compressed_pair_tests.cpp",
+      "core/compressed_tuple_tests.cpp",
+      "core/core_tests.cpp",
+      "core/cstring_view_regression_tests.cpp",
+      "core/cstring_view_tests.cpp",
+      "core/delegate_tests.cpp",
+      "core/env_tests.cpp",
+      "core/flat_hash_tests.cpp",
+      "core/hazard_pointer_tests.cpp",
+      "core/inplace_vector_tests.cpp",
+      "core/log_tests.cpp",
+      "core/logging_core_tests.cpp",
+      "core/mat4_inverse_tests.cpp",
+      "core/math_neon_shuffle_probe_tests.cpp",
+      "core/math_type_headers_intrinsics_probe.cpp",
+      "core/math_type_headers_intrinsics_tests.cpp",
+      "core/math_type_headers_probe.cpp",
+      "core/math_type_headers_probe.hpp",
+      "core/math_type_headers_tests.cpp",
+      "core/matrix_stack_tests.cpp",
+      "core/memory_pool_tests.cpp",
+      "core/platform_tests.cpp",
+      "core/print_tests.cpp",
+      "core/profiling_tests.cpp",
+      "core/sanitizers_tests.cpp",
+      "core/slot_map_tests.cpp",
+      "core/small_vector_tests.cpp",
+      "core/sparse_set_tests.cpp",
+      "core/state_dir_tests.cpp",
+      "core/static_string_tests.cpp",
+      "core/stl_align_tests.cpp",
+      "core/stl_ascii_tests.cpp",
+      "core/string_interner_tests.cpp",
+      "core/string_tests.cpp",
+      "core/stubs/valgrind/helgrind.h",
+      "core/stubs/valgrind/valgrind.h",
+      "core/tagged_heap_tests.cpp",
+      "core/unchecked_access_tests.cpp",
+      "core/valgrind_enabled.cpp",
+      "core/variant_regression_tests.cpp",
+      "core/variant_tests.cpp",
+      "core/vector_tests.cpp",
+      "export/abi_c_compile.c",
+      "export/module_abi_tests.cpp",
+      "test_support/apple_signpost_test_support.hpp",
+      "test_support/os/log.h",
+      "test_support/os/signpost.h",
+      "test_support/sync_order.hpp",
+      "test_support/sync_order_interpose.cpp",
+      "test_support/temp_directory.hpp"
+    ]
+  }
+}
